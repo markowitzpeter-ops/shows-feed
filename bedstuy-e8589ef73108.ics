@@ -8,79 +8,26 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:cmon-2026-12-17-7-30pm-la-banda-chuska-s-wi@show-bot
-DTSTAMP:20261217T205104Z
-DTSTART:20261218T003000Z
-DTEND:20261218T033000Z
-SUMMARY:★ La Banda Chuska's Winter Ball @ C'mon Everybody
-LOCATION:C'mon Everybody\, 325 Franklin Ave\, Brooklyn\, NY 11238
-DESCRIPTION:ARTIST / DJ: La Banda Chuska\nEVENT: La Banda Chuska's Winter
-  Ball\nVENUE: C'mon Everybody\, 325 Franklin Ave\, Brooklyn\, NY 11238\n
- \nTICKETS: $20.09\nTickets / event page: https://link.dice.fm/Ee033d5585
- b4?pid=443c0988\n\nLISTEN:\nSpotify: https://open.spotify.com/search/La%
- 20Banda%20Chuska\nYouTube: https://www.youtube.com/results?search_query=
- La+Banda+Chuska\n\nWHY THIS PICK: Live Latin band dance party\, strong r
- hythmic fit (match 8/10)
-URL:https://link.dice.fm/Ee033d5585b4?pid=443c0988
-END:VEVENT
-BEGIN:VEVENT
-UID:lunatico-2026-12-17-9pm-jmmr-jordan-mclean-s@show-bot
-DTSTAMP:20261217T205104Z
-DTSTART:20261218T020000Z
-DTEND:20261218T050000Z
-SUMMARY:JMMR (Jordan McLean's Musical Resistance) @ Bar LunÀtico
-LOCATION:Bar LunÀtico\, 486 Halsey St\, Brooklyn\, NY 11233
-DESCRIPTION:ARTIST / DJ: JMMR (Jordan McLean's Musical Resistance)\nVENUE
- : Bar LunÀtico\, 486 Halsey St\, Brooklyn\, NY 11233\n\nTICKETS: $10 su
- ggested cash donation\nTickets / event page: https://www.barlunatico.com
- /calendar/2026/1/23/jmmr-jordan-mcleans-musical-resistance-9ell7\n\nLIST
- EN:\nSpotify: https://open.spotify.com/search/JMMR%20%28Jordan%20McLean%
- 27s%20Musical%20Resistance%29\nYouTube: https://www.youtube.com/results?
- search_query=JMMR+%28Jordan+McLean%27s+Musical+Resistance%29\n\nWHY THIS
-  PICK: Electrobeat fused with live trumpet\, trombone and drums (match 7
- /10)
-URL:https://www.barlunatico.com/calendar/2026/1/23/jmmr-jordan-mcleans-mu
- sical-resistance-9ell7
-END:VEVENT
-BEGIN:VEVENT
-UID:pubrec-2026-12-17-7pm-trace-mountains-mall@show-bot
-DTSTAMP:20261217T205104Z
-DTSTART:20261218T000000Z
-DTEND:20261218T030000Z
-SUMMARY:Trace Mountains\, Mallory Hawk\, The Big Net @ Public Records
-LOCATION:Public Records\, 233 Butler St\, Brooklyn\, NY 11217
-DESCRIPTION:ARTIST / DJ: Trace Mountains & Mallory Hawk\nEVENT: Trace Mou
- ntains\, Mallory Hawk\, The Big Net\nVENUE: Public Records\, 233 Butler 
- St\, Brooklyn\, NY 11217\n\nTICKETS: price not shown on the venue's list
- ing - check the link.\nTickets / event page: https://link.dice.fm/f1f866
- 7a17f4\n\nLISTEN:\nSpotify: https://open.spotify.com/search/Trace%20Moun
- tains%20%26%20Mallory%20Hawk\nYouTube: https://www.youtube.com/results?s
- earch_query=Trace+Mountains+%26+Mallory+Hawk\n\nWHY THIS PICK: Indie fol
- k bill\; loosely matches folk and Dylan taste (match 7/10)
-URL:https://link.dice.fm/f1f8667a17f4
-END:VEVENT
-BEGIN:VEVENT
-UID:dice-6afdf2bee9901d0001f572b1@show-bot
-DTSTAMP:20261217T205104Z
-DTSTART:20261218T030000Z
-DTEND:20261218T060000Z
-SUMMARY:GASOLINA: Ultra Violet & Friends! @ House of Yes
-LOCATION:House of Yes\, 2 Wyckoff Avenue\, Brooklyn\, New York 11237\, Un
- ited States
-DESCRIPTION:ARTIST / DJ: Ultra Violet\nEVENT: GASOLINA: Ultra Violet & Fr
- iends!\nVENUE: House of Yes\, 2 Wyckoff Avenue\, Brooklyn\, New York 112
- 37\, United States\nNEW FIND: spotted on Dice (not one of your listed ve
- nues)\n\nTICKETS: Free\nTickets / event page: https://dice.fm/event/6afd
- f2bee9901d0001f572b1\n\nLISTEN:\nSpotify: https://open.spotify.com/searc
- h/Ultra%20Violet\nYouTube: https://www.youtube.com/results?search_query=
- Ultra+Violet\n\nWHY THIS PICK: Gasolina's Latin-leaning dance party at H
- ouse of Yes matches the listener's Afro/Latin-influenced taste and Manu 
- Chao and Flavia Coelho fandom. (match 6/10)
-URL:https://dice.fm/event/6afdf2bee9901d0001f572b1
+UID:elsewhere-2026-12-18-7pm-combo-chimbita@show-bot
+DTSTAMP:20261218T135054Z
+DTSTART:20261219T000000Z
+DTEND:20261219T030000Z
+SUMMARY:★ Combo Chimbita @ Elsewhere
+LOCATION:Elsewhere\, 599 Johnson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:ARTIST / DJ: Combo Chimbita & Yasser Tejeda\nEVENT: Combo Chi
+ mbita\nVENUE: Elsewhere\, 599 Johnson Ave\, Brooklyn\, NY 11237\n\nTICKE
+ TS: price not shown on the venue's listing - check the link.\nTickets / 
+ event page: https://www.elsewhere.club/events/2004442030070\n\nLISTEN:\n
+ Spotify: https://open.spotify.com/search/Combo%20Chimbita%20%26%20Yasser
+ %20Tejeda\nYouTube: https://www.youtube.com/results?search_query=Combo+C
+ himbita+%26+Yasser+Tejeda\n\nWHY THIS PICK: Psychedelic cumbia from Comb
+ o Chimbita blends Latin rhythms with live instruments\, matching Manu Ch
+ ao\, Biga*Ranx\, and Flavia Coelho. (match 9/10)
+URL:https://www.elsewhere.club/events/2004442030070
 END:VEVENT
 BEGIN:VEVENT
 UID:lunatico-2026-12-18-9pm-brianna-thomas-band@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20261219T020000Z
 DTEND:20261219T050000Z
 SUMMARY:★ Brianna Thomas Band @ Bar LunÀtico
@@ -97,7 +44,7 @@ URL:https://www.barlunatico.com/calendar/2026/9/12/brianna-thomas-band-7w
 END:VEVENT
 BEGIN:VEVENT
 UID:sultan-2026-12-18-7pm-las-mariquitas-colle@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20261219T000000Z
 DTEND:20261219T030000Z
 SUMMARY:★ Las Mariquitas Collective Presents: Las Mariquitas - The Sals
@@ -115,7 +62,7 @@ URL:https://link.dice.fm/KA32AB9B2DA6?PID=664BA370
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2026-12-18-7pm-combo-chimbita-10-ye@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20261219T000000Z
 DTEND:20261219T030000Z
 SUMMARY:★ Combo Chimbita - 10 Year Anniversary w/ Yasser Tejeda\, Disco
@@ -133,8 +80,25 @@ DESCRIPTION:ARTIST / DJ: Combo Chimbita & Yasser Tejeda\nEVENT: Combo Chi
 URL:https://www.elsewhere.club/events/2004442030070
 END:VEVENT
 BEGIN:VEVENT
+UID:elsewhere-2026-12-18-7pm-sosmula@show-bot
+DTSTAMP:20261218T135054Z
+DTSTART:20261219T000000Z
+DTEND:20261219T030000Z
+SUMMARY:★ SosMula @ Elsewhere
+LOCATION:Elsewhere\, 599 Johnson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:ARTIST / DJ: SosMula & Ricky Hil\nEVENT: SosMula\nVENUE: Else
+ where\, 599 Johnson Ave\, Brooklyn\, NY 11237\n\nTICKETS: price not show
+ n on the venue's listing - check the link.\nTickets / event page: https:
+ //www.elsewhere.club/events/2002591068795\n\nLISTEN:\nSpotify: https://o
+ pen.spotify.com/search/SosMula%20%26%20Ricky%20Hil\nYouTube: https://www
+ .youtube.com/results?search_query=SosMula+%26+Ricky+Hil\n\nWHY THIS PICK
+ : Live hip hop at Elsewhere suits a listener who loves 90s hip hop and t
+ he jazzy\, sample-driven sound of Digable Planets. (match 8/10)
+URL:https://www.elsewhere.club/events/2002591068795
+END:VEVENT
+BEGIN:VEVENT
 UID:pubrec-2026-12-18-6-30pm-spencer-zahn-and-fri@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20261218T233000Z
 DTEND:20261219T023000Z
 SUMMARY:Spencer Zahn and Friends: A Charlie Brown Christmas (Early Show) 
@@ -152,7 +116,7 @@ URL:https://link.dice.fm/U6bc49ad0ee3
 END:VEVENT
 BEGIN:VEVENT
 UID:pubrec-2026-12-18-8-30pm-spencer-zahn-and-fri@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20261219T013000Z
 DTEND:20261219T043000Z
 SUMMARY:Spencer Zahn and Friends: A Charlie Brown Christmas (Late Show) @
@@ -169,8 +133,27 @@ DESCRIPTION:ARTIST / DJ: Spencer Zahn\nEVENT: Spencer Zahn and Friends: A
 URL:https://link.dice.fm/D38822662faa
 END:VEVENT
 BEGIN:VEVENT
+UID:sultan-2026-12-18-7pm-las-mariquitas-the-s@show-bot
+DTSTAMP:20261218T135054Z
+DTSTART:20261219T000000Z
+DTEND:20261219T030000Z
+SUMMARY:Las Mariquitas - The Salsa Liberation Orchestra (EP Release) @ Th
+ e Sultan Room
+LOCATION:The Sultan Room\, 234 Starr St\, Brooklyn\, NY 11237
+DESCRIPTION:ARTIST / DJ: Las Mariquitas\nEVENT: Las Mariquitas - The Sals
+ a Liberation Orchestra (EP Release)\nVENUE: The Sultan Room\, 234 Starr 
+ St\, Brooklyn\, NY 11237\n\nTICKETS: $37.70\nTickets / event page: https
+ ://link.dice.fm/KA32AB9B2DA6?PID=664BA370\n\nLISTEN:\nSpotify: https://o
+ pen.spotify.com/search/Las%20Mariquitas\nYouTube: https://www.youtube.co
+ m/results?search_query=Las+Mariquitas\n\nWHY THIS PICK: Live Latin big-b
+ and brass and percussion fits this listener's love of Latin acts like Lo
+ s Fabulosos Cadillacs\, Flavia Coelho\, and Silvio Rodríguez. (match 7/
+ 10)
+URL:https://link.dice.fm/KA32AB9B2DA6?PID=664BA370
+END:VEVENT
+BEGIN:VEVENT
 UID:fnl-2026-12-18-10pm-sazonao@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20261219T030000Z
 DTEND:20261219T060000Z
 SUMMARY:Sazonao @ Friends and Lovers
@@ -188,7 +171,7 @@ URL:https://www.fnlbk.com/upcoming/2026/12/18/iho9ro46cjziyduzen55kzye5n4
 END:VEVENT
 BEGIN:VEVENT
 UID:babys-2026-12-18--baby-dance@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20261219T010000Z
 DTEND:20261219T040000Z
 SUMMARY:Baby Dance @ Baby's All Right
@@ -204,7 +187,7 @@ URL:https://wl.eventim.us/event/baby-dance/714748
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2026-12-18-10-30pm-shabe-yalda-with-clu@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20261219T033000Z
 DTEND:20261219T063000Z
 SUMMARY:Shabe Yalda with Club Joon @ Elsewhere
@@ -220,7 +203,7 @@ URL:https://www.elsewhere.club/events/2004089579882
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6afdc731ff21290001a59c3c@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20261219T030000Z
 DTEND:20261219T060000Z
 SUMMARY:Heat House: An Afrohouse Party w/ Emmanuel Jal @ SILO Brooklyn
@@ -238,7 +221,7 @@ URL:https://dice.fm/event/6afdc731ff21290001a59c3c
 END:VEVENT
 BEGIN:VEVENT
 UID:fnl-2026-12-19-10pm-quench-presents-algo@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20261220T030000Z
 DTEND:20261220T060000Z
 SUMMARY:★ QUENCH Presents Algo.Riddim: Epic B & Uproot Andy @ Friends a
@@ -257,7 +240,7 @@ URL:https://www.fnlbk.com/upcoming/2026/12/19/algo-riddim
 END:VEVENT
 BEGIN:VEVENT
 UID:sultan-2026-12-19-7pm-lpr-presents-mondo-c@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20261220T000000Z
 DTEND:20261220T030000Z
 SUMMARY:LPR Presents: Mondo Cozmo @ The Sultan Room
@@ -272,7 +255,7 @@ URL:https://kyd.to/Q3PFYDEP
 END:VEVENT
 BEGIN:VEVENT
 UID:barbes-2026-12-19-10pm-cheo-y-los-consentid@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20261220T030000Z
 DTEND:20261220T060000Z
 SUMMARY:Cheo y los Consentidos de la Casa @ Barbès
@@ -289,7 +272,7 @@ URL:https://www.barbesbrooklyn.com/events
 END:VEVENT
 BEGIN:VEVENT
 UID:fnl-2026-12-19-10pm-algo-riddim-epic-b-u@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20261220T010000Z
 DTEND:20261220T040000Z
 SUMMARY:Algo.Riddim: Epic B & Uproot Andy @ Friends and Lovers
@@ -307,7 +290,7 @@ URL:https://www.fnlbk.com/upcoming/2026/12/19/algo-riddim
 END:VEVENT
 BEGIN:VEVENT
 UID:sultan-2026-12-19-11pm-preacher-s-daughters@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20261220T040000Z
 DTEND:20261220T070000Z
 SUMMARY:Preacher's Daughters - Lisbeth vs. Ethel Night @ The Sultan Room
@@ -324,7 +307,7 @@ URL:https://link.dice.fm/I074E346E5CC?PID=664BA370
 END:VEVENT
 BEGIN:VEVENT
 UID:pubrec-2026-12-19-7pm-dos-santos@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20261220T000000Z
 DTEND:20261220T030000Z
 SUMMARY:Dos Santos @ Public Records
@@ -338,8 +321,25 @@ DESCRIPTION:ARTIST / DJ: Dos Santos\nVENUE: Public Records\, 233 Butler S
 URL:https://link.dice.fm/nf2c2c423652
 END:VEVENT
 BEGIN:VEVENT
+UID:elsewhere-2026-12-19-7pm-son-lux-friends@show-bot
+DTSTAMP:20261218T135054Z
+DTSTART:20261220T000000Z
+DTEND:20261220T030000Z
+SUMMARY:Son Lux & Friends @ Elsewhere
+LOCATION:Elsewhere\, 599 Johnson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:ARTIST / DJ: Son Lux\nEVENT: Son Lux & Friends\nVENUE: Elsewh
+ ere\, 599 Johnson Ave\, Brooklyn\, NY 11237\n\nTICKETS: price not shown 
+ on the venue's listing - check the link.\nTickets / event page: https://
+ www.elsewhere.club/events/2006005649899\n\nLISTEN:\nSpotify: https://ope
+ n.spotify.com/search/Son%20Lux\nYouTube: https://www.youtube.com/results
+ ?search_query=Son+Lux\n\nWHY THIS PICK: Experimental\, electronic-leanin
+ g songs at Elsewhere partly overlap this listener's interest in inventiv
+ e electronic music with live instruments. (match 6/10)
+URL:https://www.elsewhere.club/events/2006005649899
+END:VEVENT
+BEGIN:VEVENT
 UID:cmon-2026-12-20-8pm-dreamgirls-the-anniv@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20261221T010000Z
 DTEND:20261221T040000Z
 SUMMARY:★ Dreamgirls The Anniversary Show @ C'mon Everybody
@@ -355,7 +355,7 @@ URL:https://link.dice.fm/e0582510d905?pid=443c0988
 END:VEVENT
 BEGIN:VEVENT
 UID:pubrec-2026-12-20-3pm-shelter-a-trip-down-@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20261220T200000Z
 DTEND:20261220T230000Z
 SUMMARY:★ Shelter: A Trip Down Memory Lane @ Public Records
@@ -372,7 +372,7 @@ URL:https://link.dice.fm/kbb7bfa7c2a7
 END:VEVENT
 BEGIN:VEVENT
 UID:barbes-2026-12-20-10pm-roman-angelos-veni-v@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20261221T030000Z
 DTEND:20261221T060000Z
 SUMMARY:Roman Angelos: Veni Vidi Vinyl @ Barbès
@@ -388,7 +388,7 @@ URL:https://www.barbesbrooklyn.com/events
 END:VEVENT
 BEGIN:VEVENT
 UID:pubrec-2026-12-21-7-30pm-10k-holiday-party@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20261222T003000Z
 DTEND:20261222T033000Z
 SUMMARY:10k Holiday Party @ Public Records
@@ -404,7 +404,7 @@ URL:https://link.dice.fm/qb4a146e46f7
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6a7244578134e600012d5908@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20261222T013000Z
 DTEND:20261222T043000Z
 SUMMARY:Rev. Vince Anderson & The Love Choir XMas Supertacular! @ Union P
@@ -424,7 +424,7 @@ URL:https://dice.fm/event/6a7244578134e600012d5908
 END:VEVENT
 BEGIN:VEVENT
 UID:barbes-2026-12-22-9pm-slavic-soul-party@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20261223T020000Z
 DTEND:20261223T050000Z
 SUMMARY:Slavic Soul Party @ Barbès
@@ -440,7 +440,7 @@ URL:https://www.barbesbrooklyn.com/events
 END:VEVENT
 BEGIN:VEVENT
 UID:barbes-2026-12-23-10pm-mamady-kouyate-s-man@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20261224T030000Z
 DTEND:20261224T060000Z
 SUMMARY:Mamady Kouyate's Mandingo Ambassadors @ Barbès
@@ -457,7 +457,7 @@ URL:https://www.barbesbrooklyn.com/events
 END:VEVENT
 BEGIN:VEVENT
 UID:fnl-2026-12-23-8pm-open-jams@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20261224T010000Z
 DTEND:20261224T040000Z
 SUMMARY:Open Jams @ Friends and Lovers
@@ -473,7 +473,7 @@ URL:https://www.fnlbk.com/upcoming/2026/12/23/open-jams
 END:VEVENT
 BEGIN:VEVENT
 UID:barbes-2026-12-23-7pm-sean-gurl-s-holiday-@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20261224T000000Z
 DTEND:20261224T030000Z
 SUMMARY:Sean Gurl's Holiday Spectacular @ Barbès
@@ -489,7 +489,7 @@ URL:https://www.barbesbrooklyn.com/events
 END:VEVENT
 BEGIN:VEVENT
 UID:lunatico-2026-12-23-9pm-christmas-bash-with-@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20261224T020000Z
 DTEND:20261224T050000Z
 SUMMARY:Christmas Bash with Tomek Miernowski & Friends @ Bar LunÀtico
@@ -508,7 +508,7 @@ URL:https://www.barlunatico.com/calendar/2021/12/23/o92b366918f095eaqxafn
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b11d8d295448400016870e5@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20261224T150000Z
 DTEND:20261224T180000Z
 SUMMARY:Soul In The Horn w/ Natasha Diggs and Friends @ The Chocolate Fac
@@ -528,7 +528,7 @@ URL:https://dice.fm/event/6b11d8d295448400016870e5
 END:VEVENT
 BEGIN:VEVENT
 UID:barbes-2026-12-25-8pm-mamady-mamady-christ@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20261226T010000Z
 DTEND:20261226T040000Z
 SUMMARY:Mamady & Mamady – Christmas Edition @ Barbès
@@ -545,7 +545,7 @@ URL:https://www.barbesbrooklyn.com/events
 END:VEVENT
 BEGIN:VEVENT
 UID:sultan-2026-12-26-11pm-afrobeat-nights-nyc@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20261227T040000Z
 DTEND:20261227T070000Z
 SUMMARY:★ Afrobeat Nights NYC @ The Sultan Room
@@ -560,7 +560,7 @@ URL:https://link.dice.fm/B657F30D1786?PID=664BA370
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2026-12-26-10-30pm-disco-tehran-end-of-@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20261227T033000Z
 DTEND:20261227T063000Z
 SUMMARY:★ Disco Tehran - End of Year Party @ Elsewhere
@@ -577,7 +577,7 @@ URL:https://www.elsewhere.club/events/2003976487620
 END:VEVENT
 BEGIN:VEVENT
 UID:pubrec-2026-12-26-11pm-oscar-n-will-automag@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20261227T040000Z
 DTEND:20261227T070000Z
 SUMMARY:Oscar Nñ\, Will Automagic & S4M23\, HONEY B & DJ Shannon\, Soul 
@@ -596,7 +596,7 @@ URL:https://link.dice.fm/a5e9a49b4909
 END:VEVENT
 BEGIN:VEVENT
 UID:barbes-2026-12-26-10pm-martin-vejarano-s-ch@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20261227T030000Z
 DTEND:20261227T060000Z
 SUMMARY:Martin Vejarano's Chia's Dance Party @ Barbès
@@ -613,7 +613,7 @@ URL:https://www.barbesbrooklyn.com/events
 END:VEVENT
 BEGIN:VEVENT
 UID:lunatico-2026-12-26-9pm-itai-kriss-telavana@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20261227T020000Z
 DTEND:20261227T050000Z
 SUMMARY:Itai Kriss & Telavana @ Bar LunÀtico
@@ -633,7 +633,7 @@ URL:https://www.barlunatico.com/calendar/2017/8/28/itai-kriss-telavana-s8
 END:VEVENT
 BEGIN:VEVENT
 UID:lunatico-2026-12-27-9pm-no-socha-tony-scherr@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20261228T020000Z
 DTEND:20261228T050000Z
 SUMMARY:★ Noé Socha & Tony Scherr (duo) @ Bar LunÀtico
@@ -651,7 +651,7 @@ URL:https://www.barlunatico.com/calendar/2023/10/23/no-socha-amp-tony-sch
 END:VEVENT
 BEGIN:VEVENT
 UID:pubrec-2026-12-27-4pm-the-atrium-eli-escob@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20261227T210000Z
 DTEND:20261228T000000Z
 SUMMARY:The Atrium: Eli Escobar Open To Close @ Public Records
@@ -667,7 +667,7 @@ URL:https://link.dice.fm/y4b4b7e9831f
 END:VEVENT
 BEGIN:VEVENT
 UID:barbes-2026-12-28-9pm-a-b-e-l-a@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20261229T020000Z
 DTEND:20261229T050000Z
 SUMMARY:A.B.E.L.A. @ Barbès
@@ -683,7 +683,7 @@ URL:https://www.barbesbrooklyn.com/events
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b00a8acbafb9000019d9ff4@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20261229T013000Z
 DTEND:20261229T043000Z
 SUMMARY:Rev. Vince Anderson & The Love Choir! @ Union Pool
@@ -702,7 +702,7 @@ URL:https://dice.fm/event/6b00a8acbafb9000019d9ff4
 END:VEVENT
 BEGIN:VEVENT
 UID:barbes-2026-12-29-9pm-slavic-soul-party@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20261230T020000Z
 DTEND:20261230T050000Z
 SUMMARY:Slavic Soul Party @ Barbès
@@ -718,7 +718,7 @@ URL:https://www.barbesbrooklyn.com/events
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b1099f8e9be3a000101665a@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20261230T003000Z
 DTEND:20261230T033000Z
 SUMMARY:HIGH & MIGHTY BRASS BAND: YEAR END BASH @ Sleepwalk
@@ -738,7 +738,7 @@ URL:https://dice.fm/event/6b1099f8e9be3a000101665a
 END:VEVENT
 BEGIN:VEVENT
 UID:cmon-2026-12-29-7-30pm-remi-a-remi-wolf-dra@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20261230T003000Z
 DTEND:20261230T033000Z
 SUMMARY:REMI • A Remi Wolf Drag Tribute @ C'mon Everybody
@@ -754,7 +754,7 @@ URL:https://link.dice.fm/Yc5939988815?pid=443c0988
 END:VEVENT
 BEGIN:VEVENT
 UID:fnl-2026-12-30-7pm-salsa-na-ma@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20261231T000000Z
 DTEND:20261231T030000Z
 SUMMARY:★ Salsa Na'Ma @ Friends and Lovers
@@ -770,7 +770,7 @@ URL:https://www.fnlbk.com/upcoming/2026/12/30/salsa-nama
 END:VEVENT
 BEGIN:VEVENT
 UID:barbes-2026-12-30-10pm-mamady-kouyate-s-man@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20261231T030000Z
 DTEND:20261231T060000Z
 SUMMARY:Mamady Kouyate's Mandingo Ambassadors @ Barbès
@@ -787,7 +787,7 @@ URL:https://www.barbesbrooklyn.com/events
 END:VEVENT
 BEGIN:VEVENT
 UID:lunatico-2026-12-30-9pm-earbones@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20261231T020000Z
 DTEND:20261231T050000Z
 SUMMARY:Earbones @ Bar LunÀtico
@@ -805,7 +805,7 @@ URL:https://www.barlunatico.com/calendar/2016/8/5/trio-catarina-m2e8x-hh9
 END:VEVENT
 BEGIN:VEVENT
 UID:barbes-2026-12-30-8pm-leo-sidran@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20261231T010000Z
 DTEND:20261231T040000Z
 SUMMARY:Leo Sidran @ Barbès
@@ -820,7 +820,7 @@ URL:https://www.barbesbrooklyn.com/events
 END:VEVENT
 BEGIN:VEVENT
 UID:fnl-2026-12-31-10pm-love-supreme-the-fri@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270101T030000Z
 DTEND:20270101T060000Z
 SUMMARY:★ Love Supreme: The Friends & Lovers NYE Celebration @ Friends 
@@ -839,7 +839,7 @@ URL:https://www.fnlbk.com/upcoming/2026/12/31/love-supreme-the-friends-lo
 END:VEVENT
 BEGIN:VEVENT
 UID:barbes-2026-12-31-10pm-los-cumplea-os-new-y@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270101T030000Z
 DTEND:20270101T060000Z
 SUMMARY:Los Cumpleaños – New Year's Eve @ Barbès
@@ -855,7 +855,7 @@ URL:https://www.barbesbrooklyn.com/events
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6ae8fbe8346df80001835051@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270101T010000Z
 DTEND:20270101T040000Z
 SUMMARY:New Years Eve at the Old Savings Bank ft. Chromeo (DJ Set) @ One 
@@ -875,7 +875,7 @@ URL:https://dice.fm/event/6ae8fbe8346df80001835051
 END:VEVENT
 BEGIN:VEVENT
 UID:lunatico-2026-12-31-8-30pm-new-year-s-eve-w-sah@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270101T013000Z
 DTEND:20270101T043000Z
 SUMMARY:New Year's Eve w/ Saha Gnawa @ Bar LunÀtico
@@ -895,7 +895,7 @@ URL:https://events.ticketleap.com/tickets/bar-lunatico/new-year-s-eve-lun
 END:VEVENT
 BEGIN:VEVENT
 UID:pubrec-2026-12-31-9pm-nye-cinthie-jeremy-s@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270101T020000Z
 DTEND:20270101T050000Z
 SUMMARY:NYE: Cinthie & Jeremy Sylvester\, Fred P\, Kim Ann Foxman\, Love 
@@ -914,7 +914,7 @@ URL:https://link.dice.fm/P95da371bded
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2026-12-31-9pm-elsewhere-new-year-s@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270101T020000Z
 DTEND:20270101T050000Z
 SUMMARY:Elsewhere New Year's Eve: San Pacho\, Ben Miller\, MARTA\, Soraya
@@ -932,7 +932,7 @@ URL:https://www.elsewhere.club/events/2002092482510
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2026-12-31-10pm-elsewhere-presents-n@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270101T030000Z
 DTEND:20270101T060000Z
 SUMMARY:Elsewhere Presents New Years Eve at 99 Scott: Tinzo + Jojo\, DJ M
@@ -950,7 +950,7 @@ URL:https://www.elsewhere.club/events
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6adbb798f3cb3500011c13e3@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270101T030000Z
 DTEND:20270101T060000Z
 SUMMARY:Elsewhere Presents New Years Eve at 99 Scott: Tinzo + Jojo\, DJ M
@@ -969,8 +969,28 @@ DESCRIPTION:ARTIST / DJ: Tinzo & Jojo\nEVENT: Elsewhere Presents New Year
 URL:https://dice.fm/event/6adbb798f3cb3500011c13e3
 END:VEVENT
 BEGIN:VEVENT
+UID:pubrec-2026-12-31-9pm-cinthie-jeremy-sylve@show-bot
+DTSTAMP:20261218T135054Z
+DTSTART:20270101T020000Z
+DTEND:20270101T050000Z
+SUMMARY:Cinthie & Jeremy Sylvester\, Fred P\, Kim Ann Foxman\, Love Injec
+ tion\, Nabihah Iqbal\, Niyah West\, Subb-an @ Public Records
+LOCATION:Public Records\, 233 Butler St\, Brooklyn\, NY 11217
+DESCRIPTION:ARTIST / DJ: Cinthie & Jeremy Sylvester\nEVENT: Cinthie & Jer
+ emy Sylvester\, Fred P\, Kim Ann Foxman\, Love Injection\, Nabihah Iqbal
+ \, Niyah West\, Subb-an\nVENUE: Public Records\, 233 Butler St\, Brookly
+ n\, NY 11217\n\nTICKETS: price not shown on the venue's listing - check 
+ the link.\nTickets / event page: https://link.dice.fm/P95da371bded\n\nLI
+ STEN:\nSpotify: https://open.spotify.com/search/Cinthie%20%26%20Jeremy%2
+ 0Sylvester\nYouTube: https://www.youtube.com/results?search_query=Cinthi
+ e+%26+Jeremy+Sylvester\n\nWHY THIS PICK: A multi-room New Year's club li
+ neup with varied electronic acts partly overlaps the listener's taste fo
+ r disco-leaning\, non-repetitive dance music. (match 6/10)
+URL:https://link.dice.fm/P95da371bded
+END:VEVENT
+BEGIN:VEVENT
 UID:fnl-2027-01-01-10pm-toast-jams@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270102T030000Z
 DTEND:20270102T060000Z
 SUMMARY:★ Toast & Jams @ Friends and Lovers
@@ -986,7 +1006,7 @@ URL:https://www.fnlbk.com/upcoming/2027/1/1/toast-jams
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-01-01-11pm-new-year-s-day-soul-@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270102T040000Z
 DTEND:20270102T070000Z
 SUMMARY:★ New Year's Day: Soul Summit @ Elsewhere
@@ -1003,7 +1023,7 @@ URL:https://www.elsewhere.club/events/2004449764203
 END:VEVENT
 BEGIN:VEVENT
 UID:sultan-2027-01-01-7pm-xanadu-nye-fabulous-@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270102T000000Z
 DTEND:20270102T030000Z
 SUMMARY:★ Xanadu NYE: "Fabulous Apocalypse" ft. The Rapture\, The Cryst
@@ -1021,7 +1041,7 @@ URL:https://link.dice.fm/VE3ED1F4EC77?PID=7FFA6EED
 END:VEVENT
 BEGIN:VEVENT
 UID:pubrec-2027-01-01-4pm-nyd-ritual-the-illus@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270101T210000Z
 DTEND:20270102T000000Z
 SUMMARY:★ NYD: Ritual: The Illustrious Blacks\, Analog Soul\, Kim Anh @
@@ -1039,8 +1059,28 @@ DESCRIPTION:ARTIST / DJ: The Illustrious Blacks & Analog Soul\nEVENT: NYD
 URL:https://link.dice.fm/Z4b239151d3d
 END:VEVENT
 BEGIN:VEVENT
+UID:pubrec-2027-01-01-4pm-ritual-the-illustrio@show-bot
+DTSTAMP:20261218T135054Z
+DTSTART:20270101T210000Z
+DTEND:20270102T000000Z
+SUMMARY:Ritual: The Illustrious Blacks\, Analog Soul\, Kim Anh @ Public R
+ ecords
+LOCATION:Public Records\, 233 Butler St\, Brooklyn\, NY 11217
+DESCRIPTION:ARTIST / DJ: The Illustrious Blacks & Analog Soul\nEVENT: Rit
+ ual: The Illustrious Blacks\, Analog Soul\, Kim Anh\nVENUE: Public Recor
+ ds\, 233 Butler St\, Brooklyn\, NY 11217\n\nTICKETS: price not shown on 
+ the venue's listing - check the link.\nTickets / event page: https://lin
+ k.dice.fm/Z4b239151d3d\n\nLISTEN:\nSpotify: https://open.spotify.com/sea
+ rch/The%20Illustrious%20Blacks%20%26%20Analog%20Soul\nYouTube: https://w
+ ww.youtube.com/results?search_query=The+Illustrious+Blacks+%26+Analog+So
+ ul\n\nWHY THIS PICK: The Illustrious Blacks and Analog Soul bring live s
+ oul and funk grooves that echo Solomon Burke\, Sugar Pie DeSanto\, and S
+ tevie Wonder. (match 7/10)
+URL:https://link.dice.fm/Z4b239151d3d
+END:VEVENT
+BEGIN:VEVENT
 UID:dice-6b21aebeda234f00012cf03e@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270102T000000Z
 DTEND:20270102T030000Z
 SUMMARY:Liminal Collective: Guilty Pleasures @ Secret Location\, Brooklyn
@@ -1058,7 +1098,7 @@ URL:https://dice.fm/event/6b21aebeda234f00012cf03e
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6af614e5b185580001d261e4@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270102T010000Z
 DTEND:20270102T040000Z
 SUMMARY:New Year's Day at the Old Savings Bank ft. Vandelux (DJ Set) @ On
@@ -1078,7 +1118,7 @@ URL:https://dice.fm/event/6af614e5b185580001d261e4
 END:VEVENT
 BEGIN:VEVENT
 UID:cmon-2027-01-02-10-30pm-suck-my-disco@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270103T033000Z
 DTEND:20270103T063000Z
 SUMMARY:★ Suck My Disco @ C'mon Everybody
@@ -1093,7 +1133,7 @@ URL:https://link.dice.fm/A20dc36d8589?pid=443c0988
 END:VEVENT
 BEGIN:VEVENT
 UID:fnl-2027-01-02-10pm-aquarian-affair@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270103T030000Z
 DTEND:20270103T060000Z
 SUMMARY:★ Aquarian Affair @ Friends and Lovers
@@ -1109,7 +1149,7 @@ URL:https://www.fnlbk.com/upcoming/2027/1/2/aquarian-affair
 END:VEVENT
 BEGIN:VEVENT
 UID:pubrec-2027-01-02-11pm-lil-louis-blkshine-r@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270103T040000Z
 DTEND:20270103T070000Z
 SUMMARY:Lil Louis\, BLKshine\, Rich Medina\, nyerah\, Sasha Crush @ Publi
@@ -1127,7 +1167,7 @@ URL:https://link.dice.fm/gf39df068a78
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-01-02-11pm-armana-khan-friends@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270103T040000Z
 DTEND:20270103T070000Z
 SUMMARY:Armana Khan & Friends @ Elsewhere
@@ -1143,7 +1183,7 @@ URL:https://www.elsewhere.club/events/2003466515279
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b00a8accfcd40000164346f@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270105T013000Z
 DTEND:20270105T043000Z
 SUMMARY:Rev. Vince Anderson & The Love Choir! @ Union Pool
@@ -1162,7 +1202,7 @@ URL:https://dice.fm/event/6b00a8accfcd40000164346f
 END:VEVENT
 BEGIN:VEVENT
 UID:pubrec-2027-01-08-11pm-cravo-k-hardy-nene-h@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270109T040000Z
 DTEND:20270109T070000Z
 SUMMARY:CRAVO\, K. Hardy\, Nene H\, Mesmé\, Yasmeenah & Cutbird @ Public
@@ -1180,7 +1220,7 @@ URL:https://link.dice.fm/Hbe59a2ed1db
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-01-08-10-30pm-club-para-so-rave-de@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270109T033000Z
 DTEND:20270109T063000Z
 SUMMARY:Club Paraíso: Rave Del Mundo @ Elsewhere
@@ -1197,7 +1237,7 @@ URL:https://www.elsewhere.club/events/2005050995502
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6aac70d120b3f200016bd584@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270109T030000Z
 DTEND:20270109T060000Z
 SUMMARY:VHS X Bounce Project Present Refilled\, Nettta\, Edgar OS & More 
@@ -1216,7 +1256,7 @@ URL:https://dice.fm/event/6aac70d120b3f200016bd584
 END:VEVENT
 BEGIN:VEVENT
 UID:cmon-2027-01-09-10-30pm-pork-butt@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270110T033000Z
 DTEND:20270110T063000Z
 SUMMARY:★ Pork Butt @ C'mon Everybody
@@ -1231,7 +1271,7 @@ URL:https://link.dice.fm/d1999c3f0cfd?pid=443c0988
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-01-09-11pm-hellotones-el-hijo-d@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270110T040000Z
 DTEND:20270110T070000Z
 SUMMARY:hellotones "El Hijo de PueblaYork" - Gio Sandz\, Marvelito\, CASA
@@ -1249,7 +1289,7 @@ URL:https://www.elsewhere.club/events/2004611326440
 END:VEVENT
 BEGIN:VEVENT
 UID:pubrec-2027-01-09-11pm-scott-grooves-a-lana@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270110T040000Z
 DTEND:20270110T070000Z
 SUMMARY:Scott Grooves\, A lana\, Karizma\, Cosmo\, Sean Lyles @ Public Re
@@ -1267,7 +1307,7 @@ URL:https://link.dice.fm/d7040b3e6178
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b1c7c0bbd0350000157afec@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270110T030000Z
 DTEND:20270110T060000Z
 SUMMARY:Eli Escobar All Night Long @ Signal
@@ -1286,7 +1326,7 @@ URL:https://dice.fm/event/6b1c7c0bbd0350000157afec
 END:VEVENT
 BEGIN:VEVENT
 UID:sultan-2027-01-10-7pm-busy-s-dead-collecti@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270111T000000Z
 DTEND:20270111T030000Z
 SUMMARY:Busy's Dead Collective: Celebration of Bob Weir's Life Music @ Th
@@ -1304,7 +1344,7 @@ URL:https://link.dice.fm/KBBBEDA19DF7?PID=664BA370
 END:VEVENT
 BEGIN:VEVENT
 UID:cmon-2027-01-10-10-30pm-freak-of-the-week@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270111T033000Z
 DTEND:20270111T063000Z
 SUMMARY:Freak of the Week @ C'mon Everybody
@@ -1319,7 +1359,7 @@ URL:https://link.dice.fm/W067bcf551bc?pid=443c0988
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b00a8ac8d6c820001cb84d1@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270112T013000Z
 DTEND:20270112T043000Z
 SUMMARY:Rev. Vince Anderson & The Love Choir! @ Union Pool
@@ -1338,7 +1378,7 @@ URL:https://dice.fm/event/6b00a8ac8d6c820001cb84d1
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b2373e998dcba000197372f@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270113T000000Z
 DTEND:20270113T030000Z
 SUMMARY:FREE TUESDAY: June McDoom @ Union Pool
@@ -1355,7 +1395,7 @@ URL:https://dice.fm/event/6b2373e998dcba000197372f
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6af4c4fee6e15500012eac46@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270113T003000Z
 DTEND:20270113T033000Z
 SUMMARY:AXINE M\, ZOSHA WARPEHA + JONATHAN KAISER\, POUND OF NAME (LOPEZ/
@@ -1377,7 +1417,7 @@ URL:https://dice.fm/event/6af4c4fee6e15500012eac46
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b11c5e1c28cfd00011125d4@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270114T000000Z
 DTEND:20270114T030000Z
 SUMMARY:Told Slant • Gary's Dream • Adeline Hotel @ Union Pool
@@ -1395,7 +1435,7 @@ URL:https://dice.fm/event/6b11c5e1c28cfd00011125d4
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b00b0bfad89d00001fbef5d@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270115T010000Z
 DTEND:20270115T040000Z
 SUMMARY:★ STARDISCO: New York @ Purgatory
@@ -1412,7 +1452,7 @@ URL:https://dice.fm/event/6b00b0bfad89d00001fbef5d
 END:VEVENT
 BEGIN:VEVENT
 UID:pubrec-2027-01-14-10-30pm-20-years-of-rebirth-@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270115T033000Z
 DTEND:20270115T063000Z
 SUMMARY:★ 20 Years of Rebirth Records: Egyptian Lover\, Sal P (Liquid L
@@ -1431,7 +1471,7 @@ URL:https://link.dice.fm/rf6e94870765
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b05e1c5f119570001cbc986@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270115T010000Z
 DTEND:20270115T040000Z
 SUMMARY:With Friends (folk night + early am DJ sets) @ Hart Bar
@@ -1448,7 +1488,7 @@ URL:https://dice.fm/event/6b05e1c5f119570001cbc986
 END:VEVENT
 BEGIN:VEVENT
 UID:babys-2027-01-15--chicha-libre@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270116T010000Z
 DTEND:20270116T040000Z
 SUMMARY:★ Chicha Libre @ Baby's All Right
@@ -1465,7 +1505,7 @@ URL:https://wl.eventim.us/event/chicha-libre/706531
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-01-15-7pm-boolymon-perubaby@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270116T000000Z
 DTEND:20270116T030000Z
 SUMMARY:boolymon\, Perubaby @ Elsewhere
@@ -1482,7 +1522,7 @@ URL:https://www.elsewhere.club/events/2005704335660
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b21a5d9da234f00011a67c1@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270116T023000Z
 DTEND:20270116T053000Z
 SUMMARY:Sanaa Cadet Live! @ Williamsburg Music Center
@@ -1500,7 +1540,7 @@ URL:https://dice.fm/event/6b21a5d9da234f00011a67c1
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-01-15-10-30pm-4-year-anniversary-b@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270116T033000Z
 DTEND:20270116T063000Z
 SUMMARY:4 Year Anniversary BIAS: Cam Girl\, Ka Wai\, Nari\, OOMFCON @ Els
@@ -1518,7 +1558,7 @@ URL:https://www.elsewhere.club/events/2004599791940
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b18320bef0b950001a23a3e@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270116T030000Z
 DTEND:20270116T060000Z
 SUMMARY:Âme DJ\, Red Axes\, Pachanga Boys @ Pacha New York
@@ -1537,7 +1577,7 @@ URL:https://dice.fm/event/6b18320bef0b950001a23a3e
 END:VEVENT
 BEGIN:VEVENT
 UID:sultan-2027-01-16-7pm-contrafuego-dj-datad@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270117T000000Z
 DTEND:20270117T030000Z
 SUMMARY:Contrafuego\, DJ Datadata @ The Sultan Room
@@ -1553,7 +1593,7 @@ URL:https://link.dice.fm/Z05837B23B59?PID=664BA370
 END:VEVENT
 BEGIN:VEVENT
 UID:pubrec-2027-01-16-11pm-matisa-joe-delon-sou@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270117T040000Z
 DTEND:20270117T070000Z
 SUMMARY:MATISA\, Joe Delon\, Soul Of Hex\, MIRA MIRA @ Public Records
@@ -1570,7 +1610,7 @@ URL:https://link.dice.fm/Y700484e6e43
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b187170175d040001c5e4b3@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270117T000000Z
 DTEND:20270117T030000Z
 SUMMARY:Inara George with Mike Andrews @ Union Pool
@@ -1587,8 +1627,26 @@ DESCRIPTION:ARTIST / DJ: Inara George & Mike Andrews\nEVENT: Inara George
 URL:https://dice.fm/event/6b187170175d040001c5e4b3
 END:VEVENT
 BEGIN:VEVENT
+UID:babys-2027-01-16--winter-jazzfest@show-bot
+DTSTAMP:20261218T135054Z
+DTSTART:20270117T010000Z
+DTEND:20270117T040000Z
+SUMMARY:Winter Jazzfest @ Baby's All Right
+LOCATION:Baby's All Right\, 146 Broadway\, Brooklyn\, NY 11211
+DESCRIPTION:ARTIST / DJ: Winter Jazzfest\nVENUE: Baby's All Right\, 146 B
+ roadway\, Brooklyn\, NY 11211\n\nTICKETS: price not shown on the venue's
+  listing - check the link.\nTickets / event page: https://wl.eventim.us/
+ event/winter-jazzfest/706846\n(No start time listed\, so this is a place
+ holder at 8pm.)\n\nLISTEN:\nSpotify: https://open.spotify.com/search/Win
+ ter%20Jazzfest\nYouTube: https://www.youtube.com/results?search_query=Wi
+ nter+Jazzfest\n\nWHY THIS PICK: Multiple live jazz sets at Baby's All Ri
+ ght suit a listener who enjoys soulful\, jazz-leaning artists like Nina 
+ Simone and Stevie Wonder. (match 6/10)
+URL:https://wl.eventim.us/event/winter-jazzfest/706846
+END:VEVENT
+BEGIN:VEVENT
 UID:dice-6b0df4bc7bf22d00014349df@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270118T000000Z
 DTEND:20270118T030000Z
 SUMMARY:Funkrust Brass Band\, Conical Cacophony\, and Brassica and the Wi
@@ -1608,7 +1666,7 @@ URL:https://dice.fm/event/6b0df4bc7bf22d00014349df
 END:VEVENT
 BEGIN:VEVENT
 UID:cmon-2027-01-17-10-30pm-freak-of-the-week@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270118T033000Z
 DTEND:20270118T063000Z
 SUMMARY:Freak of the Week @ C'mon Everybody
@@ -1623,7 +1681,7 @@ URL:https://link.dice.fm/E5525055367c?pid=443c0988
 END:VEVENT
 BEGIN:VEVENT
 UID:sultan-2027-01-17-7pm-sayward-maddie-pizza@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270118T000000Z
 DTEND:20270118T030000Z
 SUMMARY:Sayward\, Maddie Pizzarelli @ The Sultan Room
@@ -1639,7 +1697,7 @@ URL:https://link.dice.fm/BA32BC5258A3?PID=664BA370
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b1dc31cf70e03000155a213@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270118T010000Z
 DTEND:20270118T040000Z
 SUMMARY:DJ Monay / DJ Ameer Brooks @ Ernest Records
@@ -1659,7 +1717,7 @@ URL:https://dice.fm/event/6b1dc31cf70e03000155a213
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b00a8ac7ecbbf000151b036@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270119T013000Z
 DTEND:20270119T043000Z
 SUMMARY:Rev. Vince Anderson & The Love Choir! @ Union Pool
@@ -1677,7 +1735,7 @@ URL:https://dice.fm/event/6b00a8ac7ecbbf000151b036
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b23746c54df230001067329@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270120T000000Z
 DTEND:20270120T030000Z
 SUMMARY:★ FREE TUESDAY: Yaya Bey @ Union Pool
@@ -1694,7 +1752,7 @@ URL:https://dice.fm/event/6b23746c54df230001067329
 END:VEVENT
 BEGIN:VEVENT
 UID:pubrec-2027-01-21-8pm-rsula-friends-with-j@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270122T010000Z
 DTEND:20270122T040000Z
 SUMMARY:Úrsula & Friends with Jhn Adms @ Public Records
@@ -1711,7 +1769,7 @@ URL:https://link.dice.fm/Zf3650d17444
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-01-22-7pm-shabazz-palaces@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270123T000000Z
 DTEND:20270123T030000Z
 SUMMARY:★ Shabazz Palaces @ Elsewhere
@@ -1727,7 +1785,7 @@ URL:https://www.elsewhere.club/events/2006350876481
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-01-22-7pm-anna-von-hausswolff@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270123T000000Z
 DTEND:20270123T030000Z
 SUMMARY:Anna von Hausswolff @ Elsewhere
@@ -1744,7 +1802,7 @@ URL:https://www.elsewhere.club/events
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b1832c8f3bb3600011b08c9@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270123T030000Z
 DTEND:20270123T060000Z
 SUMMARY:Rosa Perreo at the Onyx Room @ The Onyx Room at House of Yes
@@ -1763,7 +1821,7 @@ URL:https://dice.fm/event/6b1832c8f3bb3600011b08c9
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-01-23-7pm-who-s-dancing-no-pho@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270124T000000Z
 DTEND:20270124T030000Z
 SUMMARY:★ Who's Dancing? No-Phones Live Funk and Disco Dance Party @ El
@@ -1782,7 +1840,7 @@ URL:https://www.elsewhere.club/events/2005818327613
 END:VEVENT
 BEGIN:VEVENT
 UID:pubrec-2027-01-23-11pm-jt-donaldson-jenifa-@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270124T040000Z
 DTEND:20270124T070000Z
 SUMMARY:JT Donaldson\, Jenifa Mayanja\, Frank & Tony\, fka boursin\, Kai 
@@ -1801,7 +1859,7 @@ URL:https://link.dice.fm/Da4149f6b8bf
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-01-23-10-30pm-eli-escobar-open-to-@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270124T033000Z
 DTEND:20270124T063000Z
 SUMMARY:Eli Escobar (Open to Close)\, cutback! @ Elsewhere
@@ -1818,7 +1876,7 @@ URL:https://www.elsewhere.club/events/2002812534204
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b1ad4284f347b0001c4a35e@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270124T003000Z
 DTEND:20270124T033000Z
 SUMMARY:MARGAUX (SINGLE RELEASE)\, KATIE VON SCHLEICHER\, EVAN WRIGHT @ C
@@ -1839,7 +1897,7 @@ URL:https://dice.fm/event/6b1ad4284f347b0001c4a35e
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6af5c77367063d00010fab5e@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270123T190000Z
 DTEND:20270123T220000Z
 SUMMARY:New York Ski Lodge ft. Frank Walker @ The Roof at Superior Ingred
@@ -1859,7 +1917,7 @@ URL:https://dice.fm/event/6af5c77367063d00010fab5e
 END:VEVENT
 BEGIN:VEVENT
 UID:pubrec-2027-01-24-4pm-the-atrium-718-sessi@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270124T210000Z
 DTEND:20270125T000000Z
 SUMMARY:★ The Atrium: 718 Sessions with Danny Krivit @ Public Records
@@ -1874,8 +1932,25 @@ DESCRIPTION:ARTIST / DJ: Danny Krivit\nEVENT: The Atrium: 718 Sessions wi
 URL:https://link.dice.fm/Md1413bcb182
 END:VEVENT
 BEGIN:VEVENT
+UID:pubrec-2027-01-24-4pm-718-sessions-with-da@show-bot
+DTSTAMP:20261218T135054Z
+DTSTART:20270124T210000Z
+DTEND:20270125T000000Z
+SUMMARY:★ 718 Sessions with Danny Krivit @ Public Records
+LOCATION:Public Records\, 233 Butler St\, Brooklyn\, NY 11217
+DESCRIPTION:ARTIST / DJ: Danny Krivit\nEVENT: 718 Sessions with Danny Kri
+ vit\nVENUE: Public Records\, 233 Butler St\, Brooklyn\, NY 11217\n\nTICK
+ ETS: price not shown on the venue's listing - check the link.\nTickets /
+  event page: https://link.dice.fm/Md1413bcb182\n\nLISTEN:\nSpotify: http
+ s://open.spotify.com/search/Danny%20Krivit\nYouTube: https://www.youtube
+ .com/results?search_query=Danny+Krivit\n\nWHY THIS PICK: Danny Krivit's 
+ disco and house sessions match this listener's love of 70s disco and old
+ -school fun dance music. (match 9/10)
+URL:https://link.dice.fm/Md1413bcb182
+END:VEVENT
+BEGIN:VEVENT
 UID:cmon-2027-01-24-10-30pm-freak-of-the-week@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270125T033000Z
 DTEND:20270125T063000Z
 SUMMARY:Freak of the Week @ C'mon Everybody
@@ -1890,7 +1965,7 @@ URL:https://link.dice.fm/Faecb9438bbf?pid=443c0988
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b00a8acbafb9000019d9ff5@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270126T013000Z
 DTEND:20270126T043000Z
 SUMMARY:Rev. Vince Anderson & The Love Choir! @ Union Pool
@@ -1909,7 +1984,7 @@ URL:https://dice.fm/event/6b00a8acbafb9000019d9ff5
 END:VEVENT
 BEGIN:VEVENT
 UID:pubrec-2027-01-27-6pm-junior-boys-the-gore@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270127T230000Z
 DTEND:20270128T020000Z
 SUMMARY:Junior Boys: 'The Gore' Screening + Listening Experience @ Public
@@ -1927,7 +2002,7 @@ URL:https://link.dice.fm/l1ffbdcb1acf
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-01-29-10-30pm-miss-bashful-live-fu@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270130T033000Z
 DTEND:20270130T063000Z
 SUMMARY:Miss Bashful (Live) Full Venue Takeover @ Elsewhere
@@ -1942,8 +2017,25 @@ DESCRIPTION:ARTIST / DJ: Miss Bashful\nEVENT: Miss Bashful (Live) Full Ve
 URL:https://www.elsewhere.club/events/2002089160574
 END:VEVENT
 BEGIN:VEVENT
+UID:elsewhere-2027-01-29-10-30pm-miss-bashful-live@show-bot
+DTSTAMP:20261218T135054Z
+DTSTART:20270130T033000Z
+DTEND:20270130T063000Z
+SUMMARY:Miss Bashful (Live) @ Elsewhere
+LOCATION:Elsewhere\, 599 Johnson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:ARTIST / DJ: Miss Bashful\nEVENT: Miss Bashful (Live)\nVENUE:
+  Elsewhere\, 599 Johnson Ave\, Brooklyn\, NY 11237\n\nTICKETS: price not
+  shown on the venue's listing - check the link.\nTickets / event page: h
+ ttps://www.elsewhere.club/events/2002089160574\n\nLISTEN:\nSpotify: http
+ s://open.spotify.com/search/Miss%20Bashful\nYouTube: https://www.youtube
+ .com/results?search_query=Miss+Bashful\n\nWHY THIS PICK: A live full-ven
+ ue club takeover at Elsewhere could suit this listener's enjoyment of el
+ ectronic dance nights\, though the style is unclear. (match 6/10)
+URL:https://www.elsewhere.club/events/2002089160574
+END:VEVENT
+BEGIN:VEVENT
 UID:elsewhere-2027-01-30-10-30pm-conrad-taylor-flash-@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270131T033000Z
 DTEND:20270131T063000Z
 SUMMARY:Conrad Taylor\, Flash Gea\, BKG: SANGARANG\, DIANTORO\, JAXX B2B 
@@ -1962,7 +2054,7 @@ URL:https://www.elsewhere.club/events/2005039334624
 END:VEVENT
 BEGIN:VEVENT
 UID:pubrec-2027-01-30-11pm-portable-t-wan-carlo@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270131T040000Z
 DTEND:20270131T070000Z
 SUMMARY:Portable\, T.Wan\, Carlos Souffront\, Scotia\, kels @ Public Reco
@@ -1980,7 +2072,7 @@ URL:https://link.dice.fm/vbd57edbe98f
 END:VEVENT
 BEGIN:VEVENT
 UID:cmon-2027-01-31-10-30pm-freak-of-the-week@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270201T033000Z
 DTEND:20270201T063000Z
 SUMMARY:Freak of the Week @ C'mon Everybody
@@ -1995,7 +2087,7 @@ URL:https://link.dice.fm/Ve2b10bb82bb?pid=443c0988
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6aff5623781e62000194d8b3@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270201T000000Z
 DTEND:20270201T030000Z
 SUMMARY:JOSEPH *3rd Night Added!* @ Union Pool
@@ -2012,7 +2104,7 @@ URL:https://dice.fm/event/6aff5623781e62000194d8b3
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b00a8accfcd400001643470@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270202T013000Z
 DTEND:20270202T043000Z
 SUMMARY:Rev. Vince Anderson & The Love Choir! @ Union Pool
@@ -2031,7 +2123,7 @@ URL:https://dice.fm/event/6b00a8accfcd400001643470
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-02-03-7pm-klangkarussell-live-@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270204T000000Z
 DTEND:20270204T030000Z
 SUMMARY:Klangkarussell Live: Americas 2027 Tour @ Elsewhere
@@ -2047,7 +2139,7 @@ URL:https://www.elsewhere.club/events/2003462722936
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-02-05-7pm-marian-hill-act-two-@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270206T000000Z
 DTEND:20270206T030000Z
 SUMMARY:Marian Hill ACT TWO: THE TOUR\, Terror Jr @ Elsewhere
@@ -2064,7 +2156,7 @@ URL:https://www.elsewhere.club/events/2000481742744
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6adf588e93b306000121c196@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270205T230000Z
 DTEND:20270206T020000Z
 SUMMARY:Crooked Fingers @ Saint Vitus
@@ -2082,7 +2174,7 @@ URL:https://dice.fm/event/6adf588e93b306000121c196
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-02-06-7pm-tara-clerkin-trio-el@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270207T000000Z
 DTEND:20270207T030000Z
 SUMMARY:Tara Clerkin Trio\, Eliana Glass @ Elsewhere
@@ -2099,7 +2191,7 @@ URL:https://www.elsewhere.club/events/2006077959178
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6ad6d6434e2c340001ecc3d4@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270207T000000Z
 DTEND:20270207T030000Z
 SUMMARY:Cowboy Chords\, Juliette Reilly\, Photosynth + MORE! @ Brooklyn M
@@ -2120,7 +2212,7 @@ URL:https://dice.fm/event/6ad6d6434e2c340001ecc3d4
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b00a8ac7ecbbf000151b038@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270209T013000Z
 DTEND:20270209T043000Z
 SUMMARY:★ Rev. Vince Anderson & The Love Choir! @ Union Pool
@@ -2138,7 +2230,7 @@ URL:https://dice.fm/event/6b00a8ac7ecbbf000151b038
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b22af218561360001ccef5a@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270211T230000Z
 DTEND:20270212T020000Z
 SUMMARY:Sugarhill Records Reunion Tour ft. The Sugarhill Gang\, Kool Moe 
@@ -2160,7 +2252,7 @@ URL:https://dice.fm/event/6b22af218561360001ccef5a
 END:VEVENT
 BEGIN:VEVENT
 UID:sultan-2027-02-12-7pm-doll-parts-a-dolly-p@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270213T000000Z
 DTEND:20270213T030000Z
 SUMMARY:Doll Parts\, a Dolly Parton Cover Band @ The Sultan Room
@@ -2176,7 +2268,7 @@ URL:https://link.dice.fm/Q5C044A98A93?PID=664BA370
 END:VEVENT
 BEGIN:VEVENT
 UID:sultan-2027-02-12-11pm-boots-valentine-s-go@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270213T040000Z
 DTEND:20270213T070000Z
 SUMMARY:Boots! Valentine's à Go-Go! @ The Sultan Room
@@ -2192,7 +2284,7 @@ URL:https://link.dice.fm/Q7E8CE7C24F9?PID=664BA370
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6ad793a171e63600018a8cdf@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270213T030000Z
 DTEND:20270213T060000Z
 SUMMARY:Modeselektor @ 314 Scholes Street
@@ -2211,7 +2303,7 @@ URL:https://dice.fm/event/6ad793a171e63600018a8cdf
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6af5c7e467063d000199eeba@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270213T190000Z
 DTEND:20270213T220000Z
 SUMMARY:New York Ski Lodge ft. AR/CO @ The Roof at Superior Ingredients
@@ -2229,7 +2321,7 @@ URL:https://dice.fm/event/6af5c7e467063d000199eeba
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b00a8ac7ecbbf000151b037@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270216T013000Z
 DTEND:20270216T043000Z
 SUMMARY:★ Rev. Vince Anderson & The Love Choir! @ Union Pool
@@ -2247,7 +2339,7 @@ URL:https://dice.fm/event/6b00a8ac7ecbbf000151b037
 END:VEVENT
 BEGIN:VEVENT
 UID:pubrec-2027-02-19-6pm-new-york-records-and@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270219T230000Z
 DTEND:20270220T020000Z
 SUMMARY:New York Records and Culture with Frank Ramos @ Public Records
@@ -2263,7 +2355,7 @@ URL:https://link.dice.fm/wf538559e10d
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-02-19-10-30pm-purity-ring-dj-anama@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270220T033000Z
 DTEND:20270220T063000Z
 SUMMARY:Purity Ring (DJ)\, Anamanaguchi (DJ)\, Swordes (DJ)\, Dusqk @ Els
@@ -2281,7 +2373,7 @@ URL:https://www.elsewhere.club/events/2004684165303
 END:VEVENT
 BEGIN:VEVENT
 UID:pubrec-2027-02-20-7pm-laraaji-imal-gnawa@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270221T000000Z
 DTEND:20270221T030000Z
 SUMMARY:Laraaji & Imal Gnawa @ Public Records
@@ -2297,7 +2389,7 @@ URL:https://link.dice.fm/od9ebe0d3662
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-02-20-10pm-elsewhere-x-h0l0-jac@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270221T030000Z
 DTEND:20270221T060000Z
 SUMMARY:Elsewhere x H0L0: Jacques Greene @ H0L0 @ Elsewhere
@@ -2313,7 +2405,7 @@ URL:https://www.elsewhere.club/events/2004252800078
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-02-25-7pm-mormor@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270226T000000Z
 DTEND:20270226T030000Z
 SUMMARY:MorMor @ Elsewhere
@@ -2329,7 +2421,7 @@ URL:https://www.elsewhere.club/events/2003620055522
 END:VEVENT
 BEGIN:VEVENT
 UID:pubrec-2027-03-06-7pm-sinkane-he-s-gone-al@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270307T000000Z
 DTEND:20270307T030000Z
 SUMMARY:★ Sinkane: 'He's Gone' Album Release Show @ Public Records
@@ -2345,7 +2437,7 @@ URL:https://link.dice.fm/N9602496adeb
 END:VEVENT
 BEGIN:VEVENT
 UID:sultan-2027-03-06-7pm-the-criticals@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270307T000000Z
 DTEND:20270307T030000Z
 SUMMARY:The Criticals @ The Sultan Room
@@ -2360,7 +2452,7 @@ URL:https://link.dice.fm/I847DC316F9C?PID=664BA370
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-03-10-7pm-pivot-gang-all-my-fr@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270311T000000Z
 DTEND:20270311T030000Z
 SUMMARY:★ Pivot Gang - All My Friends Tour @ Elsewhere
@@ -2376,7 +2468,7 @@ URL:https://www.elsewhere.club/events/2004084784539
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-03-12-7pm-islandman@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270313T000000Z
 DTEND:20270313T030000Z
 SUMMARY:islandman @ Elsewhere
@@ -2392,7 +2484,7 @@ URL:https://www.elsewhere.club/events/2004131655732
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-03-13-10-30pm-eli-fur-live-hybrid@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270314T033000Z
 DTEND:20270314T063000Z
 SUMMARY:Eli & Fur (Live Hybrid) @ Elsewhere
@@ -2408,7 +2500,7 @@ URL:https://www.elsewhere.club/events/2006341990904
 END:VEVENT
 BEGIN:VEVENT
 UID:bam-2027-03-24--remote-hoods@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270325T000000Z
 DTEND:20270325T030000Z
 SUMMARY:Remote Hoods @ BAM (Brooklyn Academy of Music)
@@ -2427,7 +2519,7 @@ URL:https://commerce.bam.org/production/58713
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-03-26-7pm-priya-ragu@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270326T230000Z
 DTEND:20270327T020000Z
 SUMMARY:Priya Ragu @ Elsewhere
@@ -2443,7 +2535,7 @@ URL:https://www.elsewhere.club/events/2004128910521
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-04-01-7pm-elsewhere-presents-a@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270401T230000Z
 DTEND:20270402T020000Z
 SUMMARY:Elsewhere Presents: AKRIILA @ Knockdown Center @ Elsewhere
@@ -2459,7 +2551,7 @@ URL:https://www.elsewhere.club/events
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-04-03-10-30pm-young-franco-special@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270404T023000Z
 DTEND:20270404T053000Z
 SUMMARY:Young Franco + special guests TBA @ Elsewhere
@@ -2475,7 +2567,7 @@ URL:https://www.elsewhere.club/events/2006757394387
 END:VEVENT
 BEGIN:VEVENT
 UID:bam-2027-04-09--word-sound-power-202@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270410T000000Z
 DTEND:20270410T030000Z
 SUMMARY:Word. Sound. Power. 2027 @ BAM (Brooklyn Academy of Music)
@@ -2494,7 +2586,7 @@ URL:https://commerce.bam.org/production/58732
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-04-10-7pm-itsarius-lynnic@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270410T230000Z
 DTEND:20270411T020000Z
 SUMMARY:ItsArius + Lynnic @ Elsewhere
@@ -2510,7 +2602,7 @@ URL:https://www.elsewhere.club/events/2005991117432
 END:VEVENT
 BEGIN:VEVENT
 UID:sultan-2027-04-14-7pm-uncle-strut-presents@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270414T230000Z
 DTEND:20270415T020000Z
 SUMMARY:Uncle Strut Presents: Until the Sun Comes Up Tour @ The Sultan Ro
@@ -2527,7 +2619,7 @@ URL:https://link.dice.fm/RB29791072E1?PID=664BA370
 END:VEVENT
 BEGIN:VEVENT
 UID:sultan-2027-04-21-8pm-gyedu-blay-ambolley-@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270422T000000Z
 DTEND:20270422T030000Z
 SUMMARY:★ Gyedu-Blay Ambolley\, Super Yamba Band @ The Sultan Room
@@ -2544,7 +2636,7 @@ URL:https://link.dice.fm/N5C7D7B01CA5?PID=664BA370
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-04-21-7pm-valencia-grace@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270421T230000Z
 DTEND:20270422T020000Z
 SUMMARY:Valencia Grace @ Elsewhere
@@ -2560,7 +2652,7 @@ URL:https://www.elsewhere.club/events/1993630171510
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-04-23-10-30pm-quest-extended-set@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270424T023000Z
 DTEND:20270424T053000Z
 SUMMARY:Quest (Extended Set) @ Elsewhere
@@ -2576,7 +2668,7 @@ URL:https://www.elsewhere.club/events/2005988506623
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-04-28-7pm-fat-dog@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270428T230000Z
 DTEND:20270429T020000Z
 SUMMARY:Fat Dog @ Elsewhere
@@ -2591,7 +2683,7 @@ URL:https://www.elsewhere.club/events/2005653752364
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-04-30-7pm-yeidry@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270430T230000Z
 DTEND:20270501T020000Z
 SUMMARY:Yeidry @ Elsewhere
@@ -2606,7 +2698,7 @@ URL:https://www.elsewhere.club/events/2003212348058
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-04-30-7pm-ye-dry@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270430T230000Z
 DTEND:20270501T020000Z
 SUMMARY:YEИDRY @ Elsewhere
@@ -2623,7 +2715,7 @@ URL:https://www.elsewhere.club/events/2003212348058
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-05-11-7pm-dillom@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270511T230000Z
 DTEND:20270512T020000Z
 SUMMARY:★ Dillom @ Elsewhere
@@ -2639,7 +2731,7 @@ URL:https://www.elsewhere.club/events/2003463051920
 END:VEVENT
 BEGIN:VEVENT
 UID:fhs-2027-06-19-big-thief@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270619T213000Z
 DTEND:20270620T003000Z
 SUMMARY:★ BIG THIEF @ Forest Hills Stadium
@@ -2656,7 +2748,7 @@ URL:https://www.axs.com/events/1695440/big-thief-tickets?skin=foresthills
 END:VEVENT
 BEGIN:VEVENT
 UID:fhs-2027-07-30-jason-isbell-and-the@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270730T213000Z
 DTEND:20270731T003000Z
 SUMMARY:★ JASON ISBELL AND THE 400 UNIT & DRIVE-BY TRUCKERS @ Forest Hi
@@ -2677,7 +2769,7 @@ URL:https://www.axs.com/events/1679106/jason-isbell-and-the-400-unit-driv
 END:VEVENT
 BEGIN:VEVENT
 UID:fhs-2027-09-11-mt-joy@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270911T220000Z
 DTEND:20270912T010000Z
 SUMMARY:MT. JOY @ Forest Hills Stadium
@@ -2694,7 +2786,7 @@ URL:https://www.axs.com/events/1719544/mt-joy-tickets?skin=foresthills
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-09-17-7pm-sampa-the-great@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270917T230000Z
 DTEND:20270918T020000Z
 SUMMARY:★ Sampa The Great @ Elsewhere
@@ -2710,7 +2802,7 @@ URL:https://www.elsewhere.club/events/2004093890776
 END:VEVENT
 BEGIN:VEVENT
 UID:sultan-2027-09-19-7pm-lpr-presents-boogie-@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270919T230000Z
 DTEND:20270920T020000Z
 SUMMARY:★ LPR Presents: Boogie Belgique @ The Sultan Room
@@ -2726,7 +2818,7 @@ URL:https://link.dice.fm/GB97BE38BFEF?PID=664BA370
 END:VEVENT
 BEGIN:VEVENT
 UID:fhs-2027-09-28-fontaines-d-c@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270928T210000Z
 DTEND:20270929T000000Z
 SUMMARY:FONTAINES D.C. @ Forest Hills Stadium
@@ -2745,7 +2837,7 @@ URL:https://www.axs.com/events/1631716/fontaines-dc-tickets?skin=foresthi
 END:VEVENT
 BEGIN:VEVENT
 UID:fhs-2027-09-29-fontaines-d-c@show-bot
-DTSTAMP:20261217T205104Z
+DTSTAMP:20261218T135054Z
 DTSTART:20270929T210000Z
 DTEND:20270930T000000Z
 SUMMARY:FONTAINES D.C. @ Forest Hills Stadium
