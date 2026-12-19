@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:fnl-2026-12-19-10pm-quench-presents-algo@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20261220T030000Z
 DTEND:20261220T060000Z
 SUMMARY:★ QUENCH Presents Algo.Riddim: Epic B & Uproot Andy @ Friends a
@@ -28,7 +28,7 @@ URL:https://www.fnlbk.com/upcoming/2026/12/19/algo-riddim
 END:VEVENT
 BEGIN:VEVENT
 UID:sultan-2026-12-19-7pm-lpr-presents-mondo-c@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20261220T000000Z
 DTEND:20261220T030000Z
 SUMMARY:LPR Presents: Mondo Cozmo @ The Sultan Room
@@ -42,8 +42,25 @@ DESCRIPTION:ARTIST / DJ: Mondo Cozmo\nEVENT: LPR Presents: Mondo Cozmo\nV
 URL:https://kyd.to/Q3PFYDEP
 END:VEVENT
 BEGIN:VEVENT
+UID:hoy-2026-12-19-22-00-rosa-perreo-main-roo@show-bot
+DTSTAMP:20261219T193236Z
+DTSTART:20261220T030000Z
+DTEND:20261220T060000Z
+SUMMARY:Rosa Perreo - Main Room Takeover @ House of Yes
+LOCATION:House of Yes\, 2 Wyckoff Ave\, Brooklyn\, NY 11237
+DESCRIPTION:ARTIST / DJ: Rosa Perreo\nEVENT: Rosa Perreo - Main Room Take
+ over\nVENUE: House of Yes\, 2 Wyckoff Ave\, Brooklyn\, NY 11237\n\nTICKE
+ TS: price not shown on the venue's listing - check the link.\nTickets / 
+ event page: https://calendar.houseofyes.org/e/WYKd0aqlhw\n\nLISTEN:\nSpo
+ tify: https://open.spotify.com/search/Rosa%20Perreo\nYouTube: https://ww
+ w.youtube.com/results?search_query=Rosa+Perreo\n\nWHY THIS PICK: Rosa Pe
+ rreo's Latin perreo club night fits the listener's taste for Afro/Latin 
+ dance music like Flavia Coelho and Manu Chao. (match 7/10)
+URL:https://calendar.houseofyes.org/e/WYKd0aqlhw
+END:VEVENT
+BEGIN:VEVENT
 UID:barbes-2026-12-19-10pm-cheo-y-los-consentid@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20261220T030000Z
 DTEND:20261220T060000Z
 SUMMARY:Cheo y los Consentidos de la Casa @ Barbès
@@ -60,7 +77,7 @@ URL:https://www.barbesbrooklyn.com/events
 END:VEVENT
 BEGIN:VEVENT
 UID:fnl-2026-12-19-10pm-algo-riddim-epic-b-u@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20261220T010000Z
 DTEND:20261220T040000Z
 SUMMARY:Algo.Riddim: Epic B & Uproot Andy @ Friends and Lovers
@@ -78,7 +95,7 @@ URL:https://www.fnlbk.com/upcoming/2026/12/19/algo-riddim
 END:VEVENT
 BEGIN:VEVENT
 UID:sultan-2026-12-19-11pm-preacher-s-daughters@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20261220T040000Z
 DTEND:20261220T070000Z
 SUMMARY:Preacher's Daughters - Lisbeth vs. Ethel Night @ The Sultan Room
@@ -95,7 +112,7 @@ URL:https://link.dice.fm/I074E346E5CC?pid=664BA370
 END:VEVENT
 BEGIN:VEVENT
 UID:pubrec-2026-12-19-7pm-dos-santos@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20261220T000000Z
 DTEND:20261220T030000Z
 SUMMARY:Dos Santos @ Public Records
@@ -110,7 +127,7 @@ URL:https://link.dice.fm/nf2c2c423652
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2026-12-19-7pm-son-lux-friends@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20261220T000000Z
 DTEND:20261220T030000Z
 SUMMARY:Son Lux & Friends @ Elsewhere
@@ -126,8 +143,25 @@ DESCRIPTION:ARTIST / DJ: Son Lux\nEVENT: Son Lux & Friends\nVENUE: Elsewh
 URL:https://www.elsewhere.club/events/2006005649899
 END:VEVENT
 BEGIN:VEVENT
+UID:hoy-2026-12-19-22-00-club-works@show-bot
+DTSTAMP:20261219T193236Z
+DTSTART:20261220T030000Z
+DTEND:20261220T060000Z
+SUMMARY:CLUB WORKS @ House of Yes
+LOCATION:House of Yes\, 2 Wyckoff Ave\, Brooklyn\, NY 11237
+DESCRIPTION:ARTIST / DJ: CLUB WORKS\nVENUE: House of Yes\, 2 Wyckoff Ave\
+ , Brooklyn\, NY 11237\n\nTICKETS: price not shown on the venue's listing
+  - check the link.\nTickets / event page: https://calendar.houseofyes.or
+ g/e/vRdscEMZ0N\n\nLISTEN:\nSpotify: https://open.spotify.com/search/CLUB
+ %20WORKS\nYouTube: https://www.youtube.com/results?search_query=CLUB+WOR
+ KS\n\nWHY THIS PICK: A general dance night that may offer some non-repet
+ itive electronic fusion\, though there's no clear match to the listener'
+ s favorite artists. (match 6/10)
+URL:https://calendar.houseofyes.org/e/vRdscEMZ0N
+END:VEVENT
+BEGIN:VEVENT
 UID:cmon-2026-12-20-8pm-dreamgirls-the-anniv@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20261221T010000Z
 DTEND:20261221T040000Z
 SUMMARY:★ Dreamgirls The Anniversary Show @ C'mon Everybody
@@ -143,7 +177,7 @@ URL:https://link.dice.fm/e0582510d905?pid=443c0988
 END:VEVENT
 BEGIN:VEVENT
 UID:pubrec-2026-12-20-3pm-shelter-a-trip-down-@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20261220T200000Z
 DTEND:20261220T230000Z
 SUMMARY:★ Shelter: A Trip Down Memory Lane @ Public Records
@@ -160,7 +194,7 @@ URL:https://link.dice.fm/kbb7bfa7c2a7
 END:VEVENT
 BEGIN:VEVENT
 UID:barbes-2026-12-20-10pm-roman-angelos-veni-v@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20261221T030000Z
 DTEND:20261221T060000Z
 SUMMARY:Roman Angelos: Veni Vidi Vinyl @ Barbès
@@ -176,7 +210,7 @@ URL:https://www.barbesbrooklyn.com/events
 END:VEVENT
 BEGIN:VEVENT
 UID:babys-2026-12-20--marshall-live-from-b@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20261221T010000Z
 DTEND:20261221T040000Z
 SUMMARY:Marshall Live from Baby's @ Baby's All Right
@@ -194,7 +228,7 @@ URL:https://wl.eventim.us/event/marshall-live-from-babys/714907
 END:VEVENT
 BEGIN:VEVENT
 UID:pubrec-2026-12-21-7-30pm-10k-holiday-party@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20261222T003000Z
 DTEND:20261222T033000Z
 SUMMARY:10k Holiday Party @ Public Records
@@ -210,7 +244,7 @@ URL:https://link.dice.fm/qb4a146e46f7
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6a7244578134e600012d5908@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20261222T013000Z
 DTEND:20261222T043000Z
 SUMMARY:Rev. Vince Anderson & The Love Choir XMas Supertacular! @ Union P
@@ -230,7 +264,7 @@ URL:https://dice.fm/event/6a7244578134e600012d5908
 END:VEVENT
 BEGIN:VEVENT
 UID:barbes-2026-12-22-9pm-slavic-soul-party@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20261223T020000Z
 DTEND:20261223T050000Z
 SUMMARY:Slavic Soul Party @ Barbès
@@ -246,7 +280,7 @@ URL:https://www.barbesbrooklyn.com/events
 END:VEVENT
 BEGIN:VEVENT
 UID:barbes-2026-12-23-10pm-mamady-kouyate-s-man@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20261224T030000Z
 DTEND:20261224T060000Z
 SUMMARY:Mamady Kouyate's Mandingo Ambassadors @ Barbès
@@ -263,7 +297,7 @@ URL:https://www.barbesbrooklyn.com/events
 END:VEVENT
 BEGIN:VEVENT
 UID:fnl-2026-12-23-8pm-open-jams@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20261224T010000Z
 DTEND:20261224T040000Z
 SUMMARY:Open Jams @ Friends and Lovers
@@ -279,7 +313,7 @@ URL:https://www.fnlbk.com/upcoming/2026/12/23/open-jams
 END:VEVENT
 BEGIN:VEVENT
 UID:barbes-2026-12-23-7pm-sean-gurl-s-holiday-@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20261224T000000Z
 DTEND:20261224T030000Z
 SUMMARY:Sean Gurl's Holiday Spectacular @ Barbès
@@ -295,7 +329,7 @@ URL:https://www.barbesbrooklyn.com/events
 END:VEVENT
 BEGIN:VEVENT
 UID:lunatico-2026-12-23-9pm-christmas-bash-with-@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20261224T020000Z
 DTEND:20261224T050000Z
 SUMMARY:Christmas Bash with Tomek Miernowski & Friends @ Bar LunÀtico
@@ -314,7 +348,7 @@ URL:https://www.barlunatico.com/calendar/2021/12/23/o92b366918f095eaqxafn
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b11d8d295448400016870e5@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20261224T150000Z
 DTEND:20261224T180000Z
 SUMMARY:Soul In The Horn w/ Natasha Diggs and Friends @ The Chocolate Fac
@@ -334,7 +368,7 @@ URL:https://dice.fm/event/6b11d8d295448400016870e5
 END:VEVENT
 BEGIN:VEVENT
 UID:barbes-2026-12-25-8pm-mamady-mamady-christ@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20261226T010000Z
 DTEND:20261226T040000Z
 SUMMARY:Mamady & Mamady – Christmas Edition @ Barbès
@@ -350,8 +384,27 @@ DESCRIPTION:ARTIST / DJ: Mamady Kouyate & Mamady Kouruma\nEVENT: Mamady &
 URL:https://www.barbesbrooklyn.com/events
 END:VEVENT
 BEGIN:VEVENT
+UID:hoy-2026-12-25-22-00-misfit-xmas-jubilee-@show-bot
+DTSTAMP:20261219T193236Z
+DTSTART:20261226T030000Z
+DTEND:20261226T060000Z
+SUMMARY:Misfit Xmas: Jubilee\, Planet B\, Dirtyfinger ** FREE ENTRY ALL N
+ IGHT** @ House of Yes
+LOCATION:House of Yes\, 2 Wyckoff Ave\, Brooklyn\, NY 11237
+DESCRIPTION:ARTIST / DJ: Jubilee & Planet B\nEVENT: Misfit Xmas: Jubilee\
+ , Planet B\, Dirtyfinger ** FREE ENTRY ALL NIGHT**\nVENUE: House of Yes\
+ , 2 Wyckoff Ave\, Brooklyn\, NY 11237\n\nTICKETS: price not shown on the
+  venue's listing - check the link.\nTickets / event page: https://calend
+ ar.houseofyes.org/e/iSAo5MQKed\n\nLISTEN:\nSpotify: https://open.spotify
+ .com/search/Jubilee%20%26%20Planet%20B\nYouTube: https://www.youtube.com
+ /results?search_query=Jubilee+%26+Planet+B\n\nWHY THIS PICK: A bass and 
+ electronic dance night that could carry some funk or soul fusion\, but i
+ t's a weaker fit than the disco or hip hop nights. (match 6/10)
+URL:https://calendar.houseofyes.org/e/iSAo5MQKed
+END:VEVENT
+BEGIN:VEVENT
 UID:sultan-2026-12-26-11pm-afrobeat-nights-nyc@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20261227T040000Z
 DTEND:20261227T070000Z
 SUMMARY:★ Afrobeat Nights NYC @ The Sultan Room
@@ -366,7 +419,7 @@ URL:https://link.dice.fm/B657F30D1786?pid=664BA370
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2026-12-26-10-30pm-disco-tehran-end-of-@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20261227T033000Z
 DTEND:20261227T063000Z
 SUMMARY:★ Disco Tehran - End of Year Party @ Elsewhere
@@ -383,7 +436,7 @@ URL:https://www.elsewhere.club/events/2003976487620
 END:VEVENT
 BEGIN:VEVENT
 UID:pubrec-2026-12-26-11pm-oscar-n-will-automag@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20261227T040000Z
 DTEND:20261227T070000Z
 SUMMARY:Oscar Nñ\, Will Automagic & S4M23\, HONEY B & DJ Shannon\, Soul 
@@ -402,7 +455,7 @@ URL:https://link.dice.fm/a5e9a49b4909
 END:VEVENT
 BEGIN:VEVENT
 UID:barbes-2026-12-26-10pm-martin-vejarano-s-ch@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20261227T030000Z
 DTEND:20261227T060000Z
 SUMMARY:Martin Vejarano's Chia's Dance Party @ Barbès
@@ -419,7 +472,7 @@ URL:https://www.barbesbrooklyn.com/events
 END:VEVENT
 BEGIN:VEVENT
 UID:lunatico-2026-12-26-9pm-itai-kriss-telavana@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20261227T020000Z
 DTEND:20261227T050000Z
 SUMMARY:Itai Kriss & Telavana @ Bar LunÀtico
@@ -438,8 +491,26 @@ URL:https://www.barlunatico.com/calendar/2017/8/28/itai-kriss-telavana-s8
  3s7-w3rd5-teh9k-feldn-j7lxj-8dnyp-kg975-yyhez
 END:VEVENT
 BEGIN:VEVENT
+UID:hoy-2026-12-26-22-00-yaasssferatu-emma-x-@show-bot
+DTSTAMP:20261219T193236Z
+DTSTART:20261227T030000Z
+DTEND:20261227T060000Z
+SUMMARY:YAASSSFERATU: Emma X\, Kilbourne\, Jenna Shaw! @ House of Yes
+LOCATION:House of Yes\, 2 Wyckoff Ave\, Brooklyn\, NY 11237
+DESCRIPTION:ARTIST / DJ: Emma X & Kilbourne\nEVENT: YAASSSFERATU: Emma X\
+ , Kilbourne\, Jenna Shaw!\nVENUE: House of Yes\, 2 Wyckoff Ave\, Brookly
+ n\, NY 11237\n\nTICKETS: price not shown on the venue's listing - check 
+ the link.\nTickets / event page: https://calendar.houseofyes.org/e/iKoP5
+ OJvTq\n\nLISTEN:\nSpotify: https://open.spotify.com/search/Emma%20X%20%2
+ 6%20Kilbourne\nYouTube: https://www.youtube.com/results?search_query=Emm
+ a+X+%26+Kilbourne\n\nWHY THIS PICK: A queer dance night with electronic 
+ DJs that might include some non-repetitive grooves\, though it doesn't c
+ learly match the listener's taste. (match 6/10)
+URL:https://calendar.houseofyes.org/e/iKoP5OJvTq
+END:VEVENT
+BEGIN:VEVENT
 UID:lunatico-2026-12-27-9pm-no-socha-tony-scherr@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20261228T020000Z
 DTEND:20261228T050000Z
 SUMMARY:★ Noé Socha & Tony Scherr (duo) @ Bar LunÀtico
@@ -457,7 +528,7 @@ URL:https://www.barlunatico.com/calendar/2023/10/23/no-socha-amp-tony-sch
 END:VEVENT
 BEGIN:VEVENT
 UID:pubrec-2026-12-27-4pm-the-atrium-eli-escob@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20261227T210000Z
 DTEND:20261228T000000Z
 SUMMARY:The Atrium: Eli Escobar Open To Close @ Public Records
@@ -473,7 +544,7 @@ URL:https://link.dice.fm/y4b4b7e9831f
 END:VEVENT
 BEGIN:VEVENT
 UID:barbes-2026-12-28-9pm-a-b-e-l-a@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20261229T020000Z
 DTEND:20261229T050000Z
 SUMMARY:A.B.E.L.A. @ Barbès
@@ -489,7 +560,7 @@ URL:https://www.barbesbrooklyn.com/events
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b00a8acbafb9000019d9ff4@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20261229T013000Z
 DTEND:20261229T043000Z
 SUMMARY:Rev. Vince Anderson & The Love Choir! @ Union Pool
@@ -508,7 +579,7 @@ URL:https://dice.fm/event/6b00a8acbafb9000019d9ff4
 END:VEVENT
 BEGIN:VEVENT
 UID:barbes-2026-12-29-9pm-slavic-soul-party@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20261230T020000Z
 DTEND:20261230T050000Z
 SUMMARY:Slavic Soul Party @ Barbès
@@ -524,7 +595,7 @@ URL:https://www.barbesbrooklyn.com/events
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b1099f8e9be3a000101665a@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20261230T003000Z
 DTEND:20261230T033000Z
 SUMMARY:HIGH & MIGHTY BRASS BAND: YEAR END BASH @ Sleepwalk
@@ -544,7 +615,7 @@ URL:https://dice.fm/event/6b1099f8e9be3a000101665a
 END:VEVENT
 BEGIN:VEVENT
 UID:cmon-2026-12-29-7-30pm-remi-a-remi-wolf-dra@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20261230T003000Z
 DTEND:20261230T033000Z
 SUMMARY:REMI • A Remi Wolf Drag Tribute @ C'mon Everybody
@@ -560,7 +631,7 @@ URL:https://link.dice.fm/Yc5939988815?pid=443c0988
 END:VEVENT
 BEGIN:VEVENT
 UID:fnl-2026-12-30-7pm-salsa-na-ma@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20261231T000000Z
 DTEND:20261231T030000Z
 SUMMARY:★ Salsa Na'Ma @ Friends and Lovers
@@ -576,7 +647,7 @@ URL:https://www.fnlbk.com/upcoming/2026/12/30/salsa-nama
 END:VEVENT
 BEGIN:VEVENT
 UID:barbes-2026-12-30-10pm-mamady-kouyate-s-man@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20261231T030000Z
 DTEND:20261231T060000Z
 SUMMARY:Mamady Kouyate's Mandingo Ambassadors @ Barbès
@@ -593,7 +664,7 @@ URL:https://www.barbesbrooklyn.com/events
 END:VEVENT
 BEGIN:VEVENT
 UID:lunatico-2026-12-30-9pm-earbones@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20261231T020000Z
 DTEND:20261231T050000Z
 SUMMARY:Earbones @ Bar LunÀtico
@@ -611,7 +682,7 @@ URL:https://www.barlunatico.com/calendar/2016/8/5/trio-catarina-m2e8x-hh9
 END:VEVENT
 BEGIN:VEVENT
 UID:barbes-2026-12-30-8pm-leo-sidran@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20261231T010000Z
 DTEND:20261231T040000Z
 SUMMARY:Leo Sidran @ Barbès
@@ -626,7 +697,7 @@ URL:https://www.barbesbrooklyn.com/events
 END:VEVENT
 BEGIN:VEVENT
 UID:fnl-2026-12-31-10pm-love-supreme-the-fri@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270101T030000Z
 DTEND:20270101T060000Z
 SUMMARY:★ Love Supreme: The Friends & Lovers NYE Celebration @ Friends 
@@ -644,8 +715,28 @@ URL:https://www.fnlbk.com/upcoming/2026/12/31/love-supreme-the-friends-lo
  vers-nye-celebration
 END:VEVENT
 BEGIN:VEVENT
+UID:hoy-2026-12-31-21-00-new-year-s-eve-tony-@show-bot
+DTSTAMP:20261219T193236Z
+DTSTART:20270101T020000Z
+DTEND:20270101T050000Z
+SUMMARY:★ NEW YEAR'S EVE: Tony Humphries\, Narciss\, Sissies of Mercy\,
+  Lauren Ritter\, Niki Sadeki @ House of Yes
+LOCATION:House of Yes\, 2 Wyckoff Ave\, Brooklyn\, NY 11237
+DESCRIPTION:ARTIST / DJ: Tony Humphries & Narciss\nEVENT: NEW YEAR'S EVE:
+  Tony Humphries\, Narciss\, Sissies of Mercy\, Lauren Ritter\, Niki Sade
+ ki\nVENUE: House of Yes\, 2 Wyckoff Ave\, Brooklyn\, NY 11237\n\nTICKETS
+ : price not shown on the venue's listing - check the link.\nTickets / ev
+ ent page: https://calendar.houseofyes.org/e/AKrKt5w3Cu\n\nLISTEN:\nSpoti
+ fy: https://open.spotify.com/search/Tony%20Humphries%20%26%20Narciss\nYo
+ uTube: https://www.youtube.com/results?search_query=Tony+Humphries+%26+N
+ arciss\n\nWHY THIS PICK: Tony Humphries is a classic house and garage DJ
+  whose old-school dance grooves fit the listener's love of 70s disco and
+  fun dance music. (match 8/10)
+URL:https://calendar.houseofyes.org/e/AKrKt5w3Cu
+END:VEVENT
+BEGIN:VEVENT
 UID:barbes-2026-12-31-10pm-los-cumplea-os-new-y@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270101T030000Z
 DTEND:20270101T060000Z
 SUMMARY:Los Cumpleaños – New Year's Eve @ Barbès
@@ -661,7 +752,7 @@ URL:https://www.barbesbrooklyn.com/events
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6ae8fbe8346df80001835051@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270101T010000Z
 DTEND:20270101T040000Z
 SUMMARY:New Years Eve at the Old Savings Bank ft. Chromeo (DJ Set) @ One 
@@ -681,7 +772,7 @@ URL:https://dice.fm/event/6ae8fbe8346df80001835051
 END:VEVENT
 BEGIN:VEVENT
 UID:lunatico-2026-12-31-8-30pm-new-year-s-eve-w-sah@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270101T013000Z
 DTEND:20270101T043000Z
 SUMMARY:New Year's Eve w/ Saha Gnawa @ Bar LunÀtico
@@ -701,7 +792,7 @@ URL:https://events.ticketleap.com/tickets/bar-lunatico/new-year-s-eve-lun
 END:VEVENT
 BEGIN:VEVENT
 UID:pubrec-2026-12-31-9pm-nye-cinthie-jeremy-s@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270101T020000Z
 DTEND:20270101T050000Z
 SUMMARY:NYE: Cinthie & Jeremy Sylvester\, Fred P\, Kim Ann Foxman\, Love 
@@ -720,7 +811,7 @@ URL:https://link.dice.fm/P95da371bded
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2026-12-31-9pm-elsewhere-new-year-s@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270101T020000Z
 DTEND:20270101T050000Z
 SUMMARY:Elsewhere New Year's Eve: San Pacho\, Ben Miller\, MARTA\, Soraya
@@ -738,7 +829,7 @@ URL:https://www.elsewhere.club/events/2002092482510
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2026-12-31-10pm-elsewhere-presents-n@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270101T030000Z
 DTEND:20270101T060000Z
 SUMMARY:Elsewhere Presents New Years Eve at 99 Scott: Tinzo + Jojo\, DJ M
@@ -756,7 +847,7 @@ URL:https://www.elsewhere.club/events
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6adbb798f3cb3500011c13e3@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270101T030000Z
 DTEND:20270101T060000Z
 SUMMARY:Elsewhere Presents New Years Eve at 99 Scott: Tinzo + Jojo\, DJ M
@@ -776,7 +867,7 @@ URL:https://dice.fm/event/6adbb798f3cb3500011c13e3
 END:VEVENT
 BEGIN:VEVENT
 UID:pubrec-2026-12-31-9pm-cinthie-jeremy-sylve@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270101T020000Z
 DTEND:20270101T050000Z
 SUMMARY:Cinthie & Jeremy Sylvester\, Fred P\, Kim Ann Foxman\, Love Injec
@@ -796,7 +887,7 @@ URL:https://link.dice.fm/P95da371bded
 END:VEVENT
 BEGIN:VEVENT
 UID:fnl-2027-01-01-10pm-toast-jams@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270102T030000Z
 DTEND:20270102T060000Z
 SUMMARY:★ Toast & Jams @ Friends and Lovers
@@ -812,7 +903,7 @@ URL:https://www.fnlbk.com/upcoming/2027/1/1/toast-jams
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-01-01-11pm-new-year-s-day-soul-@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270102T040000Z
 DTEND:20270102T070000Z
 SUMMARY:★ New Year's Day: Soul Summit @ Elsewhere
@@ -829,7 +920,7 @@ URL:https://www.elsewhere.club/events/2004449764203
 END:VEVENT
 BEGIN:VEVENT
 UID:sultan-2027-01-01-7pm-xanadu-nye-fabulous-@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270102T000000Z
 DTEND:20270102T030000Z
 SUMMARY:★ Xanadu NYE: "Fabulous Apocalypse" ft. The Rapture\, The Cryst
@@ -847,7 +938,7 @@ URL:https://link.dice.fm/VE3ED1F4EC77?pid=7FFA6EED
 END:VEVENT
 BEGIN:VEVENT
 UID:pubrec-2027-01-01-4pm-nyd-ritual-the-illus@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270101T210000Z
 DTEND:20270102T000000Z
 SUMMARY:★ NYD: Ritual: The Illustrious Blacks\, Analog Soul\, Kim Anh @
@@ -866,7 +957,7 @@ URL:https://link.dice.fm/Z4b239151d3d
 END:VEVENT
 BEGIN:VEVENT
 UID:pubrec-2027-01-01-4pm-ritual-the-illustrio@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270101T210000Z
 DTEND:20270102T000000Z
 SUMMARY:Ritual: The Illustrious Blacks\, Analog Soul\, Kim Anh @ Public R
@@ -886,7 +977,7 @@ URL:https://link.dice.fm/Z4b239151d3d
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b21aebeda234f00012cf03e@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270102T000000Z
 DTEND:20270102T030000Z
 SUMMARY:Liminal Collective: Guilty Pleasures @ Secret Location\, Brooklyn
@@ -904,7 +995,7 @@ URL:https://dice.fm/event/6b21aebeda234f00012cf03e
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6af614e5b185580001d261e4@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270102T010000Z
 DTEND:20270102T040000Z
 SUMMARY:New Year's Day at the Old Savings Bank ft. Vandelux (DJ Set) @ On
@@ -923,8 +1014,28 @@ DESCRIPTION:ARTIST / DJ: Vandelux\nEVENT: New Year's Day at the Old Savin
 URL:https://dice.fm/event/6af614e5b185580001d261e4
 END:VEVENT
 BEGIN:VEVENT
+UID:hoy-2027-01-01-22-00-new-year-s-slayyy-lu@show-bot
+DTSTAMP:20261219T193236Z
+DTSTART:20270102T030000Z
+DTEND:20270102T060000Z
+SUMMARY:New Year's Slayyy: Luis Fernando\, Vice\, Mthr Trsa\, Ka Wai\, Lo
+ s Anngeles\, Nari @ House of Yes
+LOCATION:House of Yes\, 2 Wyckoff Ave\, Brooklyn\, NY 11237
+DESCRIPTION:ARTIST / DJ: Luis Fernando & Vice\nEVENT: New Year's Slayyy: 
+ Luis Fernando\, Vice\, Mthr Trsa\, Ka Wai\, Los Anngeles\, Nari\nVENUE: 
+ House of Yes\, 2 Wyckoff Ave\, Brooklyn\, NY 11237\n\nTICKETS: price not
+  shown on the venue's listing - check the link.\nTickets / event page: h
+ ttps://calendar.houseofyes.org/e/nsL0KMs3iA\n\nLISTEN:\nSpotify: https:/
+ /open.spotify.com/search/Luis%20Fernando%20%26%20Vice\nYouTube: https://
+ www.youtube.com/results?search_query=Luis+Fernando+%26+Vice\n\nWHY THIS 
+ PICK: A multi-DJ New Year's night with a mix of styles that only partly 
+ matches the listener's love of disco and non-repetitive electronic music
+ . (match 6/10)
+URL:https://calendar.houseofyes.org/e/nsL0KMs3iA
+END:VEVENT
+BEGIN:VEVENT
 UID:cmon-2027-01-02-10-30pm-suck-my-disco@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270103T033000Z
 DTEND:20270103T063000Z
 SUMMARY:★ Suck My Disco @ C'mon Everybody
@@ -939,7 +1050,7 @@ URL:https://link.dice.fm/A20dc36d8589?pid=443c0988
 END:VEVENT
 BEGIN:VEVENT
 UID:fnl-2027-01-02-10pm-aquarian-affair@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270103T030000Z
 DTEND:20270103T060000Z
 SUMMARY:★ Aquarian Affair @ Friends and Lovers
@@ -955,7 +1066,7 @@ URL:https://www.fnlbk.com/upcoming/2027/1/2/aquarian-affair
 END:VEVENT
 BEGIN:VEVENT
 UID:pubrec-2027-01-02-11pm-lil-louis-blkshine-r@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270103T040000Z
 DTEND:20270103T070000Z
 SUMMARY:Lil Louis\, BLKshine\, Rich Medina\, nyerah\, Sasha Crush @ Publi
@@ -973,7 +1084,7 @@ URL:https://link.dice.fm/gf39df068a78
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-01-02-11pm-armana-khan-friends@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270103T040000Z
 DTEND:20270103T070000Z
 SUMMARY:Armana Khan & Friends @ Elsewhere
@@ -988,8 +1099,27 @@ DESCRIPTION:ARTIST / DJ: Armana Khan\nEVENT: Armana Khan & Friends\nVENUE
 URL:https://www.elsewhere.club/events/2003466515279
 END:VEVENT
 BEGIN:VEVENT
+UID:hoy-2027-01-02-22-00-new-year-s-dream-ena@show-bot
+DTSTAMP:20261219T193236Z
+DTSTART:20270103T030000Z
+DTEND:20270103T060000Z
+SUMMARY:New Year's Dream: Enamour\, Yuvèe and Pussy Wagon in Onyx! @ Hou
+ se of Yes
+LOCATION:House of Yes\, 2 Wyckoff Ave\, Brooklyn\, NY 11237
+DESCRIPTION:ARTIST / DJ: Enamour & Yuvèe\nEVENT: New Year's Dream: Enamo
+ ur\, Yuvèe and Pussy Wagon in Onyx!\nVENUE: House of Yes\, 2 Wyckoff Av
+ e\, Brooklyn\, NY 11237\n\nTICKETS: price not shown on the venue's listi
+ ng - check the link.\nTickets / event page: https://calendar.houseofyes.
+ org/e/HVA6BIaMgQ\n\nLISTEN:\nSpotify: https://open.spotify.com/search/En
+ amour%20%26%20Yuv%C3%A8e\nYouTube: https://www.youtube.com/results?searc
+ h_query=Enamour+%26+Yuv%C3%A8e\n\nWHY THIS PICK: A dance night with seve
+ ral DJs that may offer some non-repetitive electronic grooves\, though i
+ t's not a clear match to this listener's favorites. (match 6/10)
+URL:https://calendar.houseofyes.org/e/HVA6BIaMgQ
+END:VEVENT
+BEGIN:VEVENT
 UID:dice-6b00a8accfcd40000164346f@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270105T013000Z
 DTEND:20270105T043000Z
 SUMMARY:Rev. Vince Anderson & The Love Choir! @ Union Pool
@@ -1008,7 +1138,7 @@ URL:https://dice.fm/event/6b00a8accfcd40000164346f
 END:VEVENT
 BEGIN:VEVENT
 UID:cmon-2027-01-05-8pm-anthology-doja-cat@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270106T010000Z
 DTEND:20270106T040000Z
 SUMMARY:Anthology: Doja Cat @ C'mon Everybody
@@ -1024,8 +1154,26 @@ DESCRIPTION:ARTIST / DJ: Anthology: Doja Cat\nVENUE: C'mon Everybody\, 32
 URL:https://link.dice.fm/ee01d790b2d6?pid=443c0988
 END:VEVENT
 BEGIN:VEVENT
+UID:hoy-2027-01-08-22-00-afromuzika-kitty-amo@show-bot
+DTSTAMP:20261219T193236Z
+DTSTART:20270109T030000Z
+DTEND:20270109T060000Z
+SUMMARY:★ AFROMUZIKA: Kitty Amor & Omar ؏ @ House of Yes
+LOCATION:House of Yes\, 2 Wyckoff Ave\, Brooklyn\, NY 11237
+DESCRIPTION:ARTIST / DJ: Kitty Amor & Omar ؏\nEVENT: AFROMUZIKA: Kitty A
+ mor & Omar ؏\nVENUE: House of Yes\, 2 Wyckoff Ave\, Brooklyn\, NY 11237
+ \n\nTICKETS: price not shown on the venue's listing - check the link.\nT
+ ickets / event page: https://calendar.houseofyes.org/e/YgO6ivIP4j\n\nLIS
+ TEN:\nSpotify: https://open.spotify.com/search/Kitty%20Amor%20%26%20Omar
+ %20%D8%8F\nYouTube: https://www.youtube.com/results?search_query=Kitty+A
+ mor+%26+Omar+%D8%8F\n\nWHY THIS PICK: AFROMUZIKA's Afro-fusion dance nig
+ ht fits this listener's taste for Afro/Latin rhythms and grooves like Ak
+ alé Wubé and Girma Bèyènè. (match 9/10)
+URL:https://calendar.houseofyes.org/e/YgO6ivIP4j
+END:VEVENT
+BEGIN:VEVENT
 UID:pubrec-2027-01-08-11pm-cravo-k-hardy-nene-h@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270109T040000Z
 DTEND:20270109T070000Z
 SUMMARY:CRAVO\, K. Hardy\, Nene H\, Mesmé\, Yasmeenah & Cutbird @ Public
@@ -1043,7 +1191,7 @@ URL:https://link.dice.fm/Hbe59a2ed1db
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-01-08-10-30pm-club-para-so-rave-de@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270109T033000Z
 DTEND:20270109T063000Z
 SUMMARY:Club Paraíso: Rave Del Mundo @ Elsewhere
@@ -1060,7 +1208,7 @@ URL:https://www.elsewhere.club/events/2005050995502
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6aac70d120b3f200016bd584@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270109T030000Z
 DTEND:20270109T060000Z
 SUMMARY:VHS X Bounce Project Present Refilled\, Nettta\, Edgar OS & More 
@@ -1079,7 +1227,7 @@ URL:https://dice.fm/event/6aac70d120b3f200016bd584
 END:VEVENT
 BEGIN:VEVENT
 UID:cmon-2027-01-09-10-30pm-pork-butt@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270110T033000Z
 DTEND:20270110T063000Z
 SUMMARY:★ Pork Butt @ C'mon Everybody
@@ -1094,7 +1242,7 @@ URL:https://link.dice.fm/d1999c3f0cfd?pid=443c0988
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-01-09-11pm-hellotones-el-hijo-d@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270110T040000Z
 DTEND:20270110T070000Z
 SUMMARY:hellotones "El Hijo de PueblaYork" - Gio Sandz\, Marvelito\, CASA
@@ -1112,7 +1260,7 @@ URL:https://www.elsewhere.club/events/2004611326440
 END:VEVENT
 BEGIN:VEVENT
 UID:pubrec-2027-01-09-11pm-scott-grooves-a-lana@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270110T040000Z
 DTEND:20270110T070000Z
 SUMMARY:Scott Grooves\, A lana\, Karizma\, Cosmo\, Sean Lyles @ Public Re
@@ -1130,7 +1278,7 @@ URL:https://link.dice.fm/d7040b3e6178
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b1c7c0bbd0350000157afec@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270110T030000Z
 DTEND:20270110T060000Z
 SUMMARY:Eli Escobar All Night Long @ Signal
@@ -1148,8 +1296,25 @@ DESCRIPTION:ARTIST / DJ: Eli Escobar\nEVENT: Eli Escobar All Night Long\n
 URL:https://dice.fm/event/6b1c7c0bbd0350000157afec
 END:VEVENT
 BEGIN:VEVENT
+UID:hoy-2027-01-09-22-00-futch@show-bot
+DTSTAMP:20261219T193236Z
+DTSTART:20270110T030000Z
+DTEND:20270110T060000Z
+SUMMARY:FUTCH @ House of Yes
+LOCATION:House of Yes\, 2 Wyckoff Ave\, Brooklyn\, NY 11237
+DESCRIPTION:ARTIST / DJ: FUTCH\nVENUE: House of Yes\, 2 Wyckoff Ave\, Bro
+ oklyn\, NY 11237\n\nTICKETS: price not shown on the venue's listing - ch
+ eck the link.\nTickets / event page: https://calendar.houseofyes.org/e/H
+ w9h01sRbr\n\nLISTEN:\nSpotify: https://open.spotify.com/search/FUTCH\nYo
+ uTube: https://www.youtube.com/results?search_query=FUTCH\n\nWHY THIS PI
+ CK: A dance night with an electronic DJ that may suit the listener's tas
+ te for non-repetitive grooves\, though it's not a clear favorite match. 
+ (match 6/10)
+URL:https://calendar.houseofyes.org/e/Hw9h01sRbr
+END:VEVENT
+BEGIN:VEVENT
 UID:sultan-2027-01-10-7pm-busy-s-dead-collecti@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270111T000000Z
 DTEND:20270111T030000Z
 SUMMARY:Busy's Dead Collective: Celebration of Bob Weir's Life Music @ Th
@@ -1167,7 +1332,7 @@ URL:https://link.dice.fm/KBBBEDA19DF7?pid=664BA370
 END:VEVENT
 BEGIN:VEVENT
 UID:cmon-2027-01-10-10-30pm-freak-of-the-week@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270111T033000Z
 DTEND:20270111T063000Z
 SUMMARY:Freak of the Week @ C'mon Everybody
@@ -1182,7 +1347,7 @@ URL:https://link.dice.fm/W067bcf551bc?pid=443c0988
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b00a8ac8d6c820001cb84d1@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270112T013000Z
 DTEND:20270112T043000Z
 SUMMARY:Rev. Vince Anderson & The Love Choir! @ Union Pool
@@ -1201,7 +1366,7 @@ URL:https://dice.fm/event/6b00a8ac8d6c820001cb84d1
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b2373e998dcba000197372f@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270113T000000Z
 DTEND:20270113T030000Z
 SUMMARY:FREE TUESDAY: June McDoom @ Union Pool
@@ -1218,7 +1383,7 @@ URL:https://dice.fm/event/6b2373e998dcba000197372f
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6af4c4fee6e15500012eac46@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270113T003000Z
 DTEND:20270113T033000Z
 SUMMARY:AXINE M\, ZOSHA WARPEHA + JONATHAN KAISER\, POUND OF NAME (LOPEZ/
@@ -1240,7 +1405,7 @@ URL:https://dice.fm/event/6af4c4fee6e15500012eac46
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b11c5e1c28cfd00011125d4@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270114T000000Z
 DTEND:20270114T030000Z
 SUMMARY:Told Slant • Gary's Dream • Adeline Hotel @ Union Pool
@@ -1258,7 +1423,7 @@ URL:https://dice.fm/event/6b11c5e1c28cfd00011125d4
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b00b0bfad89d00001fbef5d@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270115T010000Z
 DTEND:20270115T040000Z
 SUMMARY:★ STARDISCO: New York @ Purgatory
@@ -1275,7 +1440,7 @@ URL:https://dice.fm/event/6b00b0bfad89d00001fbef5d
 END:VEVENT
 BEGIN:VEVENT
 UID:pubrec-2027-01-14-10-30pm-20-years-of-rebirth-@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270115T033000Z
 DTEND:20270115T063000Z
 SUMMARY:★ 20 Years of Rebirth Records: Egyptian Lover\, Sal P (Liquid L
@@ -1294,7 +1459,7 @@ URL:https://link.dice.fm/rf6e94870765
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b05e1c5f119570001cbc986@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270115T010000Z
 DTEND:20270115T040000Z
 SUMMARY:With Friends (folk night + early am DJ sets) @ Hart Bar
@@ -1311,7 +1476,7 @@ URL:https://dice.fm/event/6b05e1c5f119570001cbc986
 END:VEVENT
 BEGIN:VEVENT
 UID:babys-2027-01-15--chicha-libre@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270116T010000Z
 DTEND:20270116T040000Z
 SUMMARY:★ Chicha Libre @ Baby's All Right
@@ -1328,7 +1493,7 @@ URL:https://wl.eventim.us/event/chicha-libre/706531
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-01-15-7pm-boolymon-perubaby@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270116T000000Z
 DTEND:20270116T030000Z
 SUMMARY:boolymon\, Perubaby @ Elsewhere
@@ -1345,7 +1510,7 @@ URL:https://www.elsewhere.club/events/2005704335660
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b21a5d9da234f00011a67c1@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270116T023000Z
 DTEND:20270116T053000Z
 SUMMARY:Sanaa Cadet Live! @ Williamsburg Music Center
@@ -1363,7 +1528,7 @@ URL:https://dice.fm/event/6b21a5d9da234f00011a67c1
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-01-15-10-30pm-4-year-anniversary-b@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270116T033000Z
 DTEND:20270116T063000Z
 SUMMARY:4 Year Anniversary BIAS: Cam Girl\, Ka Wai\, Nari\, OOMFCON @ Els
@@ -1381,7 +1546,7 @@ URL:https://www.elsewhere.club/events/2004599791940
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b18320bef0b950001a23a3e@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270116T030000Z
 DTEND:20270116T060000Z
 SUMMARY:Âme DJ\, Red Axes\, Pachanga Boys @ Pacha New York
@@ -1399,8 +1564,27 @@ DESCRIPTION:ARTIST / DJ: Âme & Red Axes\nEVENT: Âme DJ\, Red Axes\, Pac
 URL:https://dice.fm/event/6b18320bef0b950001a23a3e
 END:VEVENT
 BEGIN:VEVENT
+UID:hoy-2027-01-15-22-00-happy-birthday-hoy-n@show-bot
+DTSTAMP:20261219T193236Z
+DTSTART:20270116T030000Z
+DTEND:20270116T060000Z
+SUMMARY:HAPPY BIRTHDAY HOY Night 1: 11 Year Anniversary @ House of Yes
+LOCATION:House of Yes\, 2 Wyckoff Ave\, Brooklyn\, NY 11237
+DESCRIPTION:ARTIST / DJ: HAPPY BIRTHDAY HOY Night 1: 11 Year Anniversary\
+ nVENUE: House of Yes\, 2 Wyckoff Ave\, Brooklyn\, NY 11237\n\nTICKETS: p
+ rice not shown on the venue's listing - check the link.\nTickets / event
+  page: https://calendar.houseofyes.org/e/gTuFneYXuz\n\nLISTEN:\nSpotify:
+  https://open.spotify.com/search/HAPPY%20BIRTHDAY%20HOY%20Night%201%3A%2
+ 011%20Year%20Anniversary\nYouTube: https://www.youtube.com/results?searc
+ h_query=HAPPY+BIRTHDAY+HOY+Night+1%3A+11+Year+Anniversary\n\nWHY THIS PI
+ CK: A club anniversary night with an unspecified lineup that might inclu
+ de some good dance grooves but doesn't clearly match the listener's tast
+ e. (match 6/10)
+URL:https://calendar.houseofyes.org/e/gTuFneYXuz
+END:VEVENT
+BEGIN:VEVENT
 UID:sultan-2027-01-16-7pm-contrafuego-dj-datad@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270117T000000Z
 DTEND:20270117T030000Z
 SUMMARY:Contrafuego\, DJ Datadata @ The Sultan Room
@@ -1416,7 +1600,7 @@ URL:https://link.dice.fm/Z05837B23B59?pid=664BA370
 END:VEVENT
 BEGIN:VEVENT
 UID:pubrec-2027-01-16-11pm-matisa-joe-delon-sou@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270117T040000Z
 DTEND:20270117T070000Z
 SUMMARY:MATISA\, Joe Delon\, Soul Of Hex\, MIRA MIRA @ Public Records
@@ -1433,7 +1617,7 @@ URL:https://link.dice.fm/Y700484e6e43
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b187170175d040001c5e4b3@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270117T000000Z
 DTEND:20270117T030000Z
 SUMMARY:Inara George with Mike Andrews @ Union Pool
@@ -1451,7 +1635,7 @@ URL:https://dice.fm/event/6b187170175d040001c5e4b3
 END:VEVENT
 BEGIN:VEVENT
 UID:babys-2027-01-16--winter-jazzfest@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270117T010000Z
 DTEND:20270117T040000Z
 SUMMARY:Winter Jazzfest @ Baby's All Right
@@ -1468,8 +1652,28 @@ DESCRIPTION:ARTIST / DJ: Winter Jazzfest\nVENUE: Baby's All Right\, 146 B
 URL:https://wl.eventim.us/event/winter-jazzfest/706846
 END:VEVENT
 BEGIN:VEVENT
+UID:hoy-2027-01-16-22-00-happy-birthday-hoy-n@show-bot
+DTSTAMP:20261219T193236Z
+DTSTART:20270117T030000Z
+DTEND:20270117T060000Z
+SUMMARY:HAPPY BIRTHDAY HOY Night 2: 11 Year Anniversary with Anene (with 
+ Special Guests) + SanDia @ House of Yes
+LOCATION:House of Yes\, 2 Wyckoff Ave\, Brooklyn\, NY 11237
+DESCRIPTION:ARTIST / DJ: Anene & SanDia\nEVENT: HAPPY BIRTHDAY HOY Night 
+ 2: 11 Year Anniversary with Anene (with Special Guests) + SanDia\nVENUE:
+  House of Yes\, 2 Wyckoff Ave\, Brooklyn\, NY 11237\n\nTICKETS: price no
+ t shown on the venue's listing - check the link.\nTickets / event page: 
+ https://calendar.houseofyes.org/e/DhKIvhFDSq\n\nLISTEN:\nSpotify: https:
+ //open.spotify.com/search/Anene%20%26%20SanDia\nYouTube: https://www.you
+ tube.com/results?search_query=Anene+%26+SanDia\n\nWHY THIS PICK: A club 
+ anniversary night with an unspecified lineup that might include some goo
+ d dance grooves but doesn't clearly match the listener's taste. (match 6
+ /10)
+URL:https://calendar.houseofyes.org/e/DhKIvhFDSq
+END:VEVENT
+BEGIN:VEVENT
 UID:dice-6b0df4bc7bf22d00014349df@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270118T000000Z
 DTEND:20270118T030000Z
 SUMMARY:Funkrust Brass Band\, Conical Cacophony\, and Brassica and the Wi
@@ -1489,7 +1693,7 @@ URL:https://dice.fm/event/6b0df4bc7bf22d00014349df
 END:VEVENT
 BEGIN:VEVENT
 UID:cmon-2027-01-17-10-30pm-freak-of-the-week@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270118T033000Z
 DTEND:20270118T063000Z
 SUMMARY:Freak of the Week @ C'mon Everybody
@@ -1504,7 +1708,7 @@ URL:https://link.dice.fm/E5525055367c?pid=443c0988
 END:VEVENT
 BEGIN:VEVENT
 UID:sultan-2027-01-17-7pm-sayward-maddie-pizza@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270118T000000Z
 DTEND:20270118T030000Z
 SUMMARY:Sayward\, Maddie Pizzarelli @ The Sultan Room
@@ -1520,7 +1724,7 @@ URL:https://link.dice.fm/BA32BC5258A3?pid=664BA370
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b1dc31cf70e03000155a213@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270118T010000Z
 DTEND:20270118T040000Z
 SUMMARY:DJ Monay / DJ Ameer Brooks @ Ernest Records
@@ -1540,7 +1744,7 @@ URL:https://dice.fm/event/6b1dc31cf70e03000155a213
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b00a8ac7ecbbf000151b036@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270119T013000Z
 DTEND:20270119T043000Z
 SUMMARY:Rev. Vince Anderson & The Love Choir! @ Union Pool
@@ -1558,7 +1762,7 @@ URL:https://dice.fm/event/6b00a8ac7ecbbf000151b036
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b23746c54df230001067329@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270120T000000Z
 DTEND:20270120T030000Z
 SUMMARY:★ FREE TUESDAY: Yaya Bey @ Union Pool
@@ -1575,7 +1779,7 @@ URL:https://dice.fm/event/6b23746c54df230001067329
 END:VEVENT
 BEGIN:VEVENT
 UID:pubrec-2027-01-21-8pm-rsula-friends-with-j@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270122T010000Z
 DTEND:20270122T040000Z
 SUMMARY:Úrsula & Friends with Jhn Adms @ Public Records
@@ -1591,8 +1795,26 @@ DESCRIPTION:ARTIST / DJ: Úrsula & Friends\nEVENT: Úrsula & Friends with
 URL:https://link.dice.fm/Zf3650d17444
 END:VEVENT
 BEGIN:VEVENT
+UID:hoy-2027-01-22-22-00-chic-olive-f-and-sha@show-bot
+DTSTAMP:20261219T193236Z
+DTSTART:20270123T030000Z
+DTEND:20270123T060000Z
+SUMMARY:★ CHIC: Olive F and Shaun Ross @ House of Yes
+LOCATION:House of Yes\, 2 Wyckoff Ave\, Brooklyn\, NY 11237
+DESCRIPTION:ARTIST / DJ: Olive F & Shaun Ross\nEVENT: CHIC: Olive F and S
+ haun Ross\nVENUE: House of Yes\, 2 Wyckoff Ave\, Brooklyn\, NY 11237\n\n
+ TICKETS: price not shown on the venue's listing - check the link.\nTicke
+ ts / event page: https://calendar.houseofyes.org/e/39vuj8BrrJ\n\nLISTEN:
+ \nSpotify: https://open.spotify.com/search/Olive%20F%20%26%20Shaun%20Ros
+ s\nYouTube: https://www.youtube.com/results?search_query=Olive+F+%26+Sha
+ un+Ross\n\nWHY THIS PICK: CHIC is a legendary 70s disco band\, and this 
+ night's DJs deliver the sophisticated\, funky disco grooves this listene
+ r loves. (match 10/10)
+URL:https://calendar.houseofyes.org/e/39vuj8BrrJ
+END:VEVENT
+BEGIN:VEVENT
 UID:elsewhere-2027-01-22-7pm-shabazz-palaces@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270123T000000Z
 DTEND:20270123T030000Z
 SUMMARY:★ Shabazz Palaces @ Elsewhere
@@ -1608,7 +1830,7 @@ URL:https://www.elsewhere.club/events/2006350876481
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-01-22-7pm-anna-von-hausswolff@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270123T000000Z
 DTEND:20270123T030000Z
 SUMMARY:Anna von Hausswolff @ Elsewhere
@@ -1624,8 +1846,25 @@ DESCRIPTION:ARTIST / DJ: Anna von Hausswolff\nVENUE: Elsewhere\, 599 John
 URL:https://www.elsewhere.club/events
 END:VEVENT
 BEGIN:VEVENT
+UID:hoy-2027-01-22-22-00-rosa-perreo-at-the-o@show-bot
+DTSTAMP:20261219T193236Z
+DTSTART:20270123T030000Z
+DTEND:20270123T060000Z
+SUMMARY:Rosa Perreo at the Onyx Room @ House of Yes
+LOCATION:House of Yes\, 2 Wyckoff Ave\, Brooklyn\, NY 11237
+DESCRIPTION:ARTIST / DJ: Rosa Perreo\nEVENT: Rosa Perreo at the Onyx Room
+ \nVENUE: House of Yes\, 2 Wyckoff Ave\, Brooklyn\, NY 11237\n\nTICKETS: 
+ price not shown on the venue's listing - check the link.\nTickets / even
+ t page: https://calendar.houseofyes.org/e/JjKcQSQ3IS\n\nLISTEN:\nSpotify
+ : https://open.spotify.com/search/Rosa%20Perreo\nYouTube: https://www.yo
+ utube.com/results?search_query=Rosa+Perreo\n\nWHY THIS PICK: Rosa Perreo
+ 's Latin perreo night fits the listener's taste for Afro/Latin dance mus
+ ic like Synapson and Flavia Coelho. (match 7/10)
+URL:https://calendar.houseofyes.org/e/JjKcQSQ3IS
+END:VEVENT
+BEGIN:VEVENT
 UID:dice-6b1832c8f3bb3600011b08c9@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270123T030000Z
 DTEND:20270123T060000Z
 SUMMARY:Rosa Perreo at the Onyx Room @ The Onyx Room at House of Yes
@@ -1644,7 +1883,7 @@ URL:https://dice.fm/event/6b1832c8f3bb3600011b08c9
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-01-23-7pm-who-s-dancing-no-pho@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270124T000000Z
 DTEND:20270124T030000Z
 SUMMARY:★ Who's Dancing? No-Phones Live Funk and Disco Dance Party @ El
@@ -1663,7 +1902,7 @@ URL:https://www.elsewhere.club/events/2005818327613
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-01-23-7pm-partygirl-boyscoutma@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270124T000000Z
 DTEND:20270124T030000Z
 SUMMARY:Partygirl\, Boyscoutmarie\, Weathergirl @ Elsewhere
@@ -1681,7 +1920,7 @@ URL:https://www.elsewhere.club/events/2006940739778
 END:VEVENT
 BEGIN:VEVENT
 UID:pubrec-2027-01-23-11pm-jt-donaldson-jenifa-@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270124T040000Z
 DTEND:20270124T070000Z
 SUMMARY:JT Donaldson\, Jenifa Mayanja\, Frank & Tony\, fka boursin\, Kai 
@@ -1700,7 +1939,7 @@ URL:https://link.dice.fm/Da4149f6b8bf
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-01-23-10-30pm-eli-escobar-open-to-@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270124T033000Z
 DTEND:20270124T063000Z
 SUMMARY:Eli Escobar (Open to Close)\, cutback! @ Elsewhere
@@ -1717,7 +1956,7 @@ URL:https://www.elsewhere.club/events/2002812534204
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b1ad4284f347b0001c4a35e@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270124T003000Z
 DTEND:20270124T033000Z
 SUMMARY:MARGAUX (SINGLE RELEASE)\, KATIE VON SCHLEICHER\, EVAN WRIGHT @ C
@@ -1738,7 +1977,7 @@ URL:https://dice.fm/event/6b1ad4284f347b0001c4a35e
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6af5c77367063d00010fab5e@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270123T190000Z
 DTEND:20270123T220000Z
 SUMMARY:New York Ski Lodge ft. Frank Walker @ The Roof at Superior Ingred
@@ -1758,7 +1997,7 @@ URL:https://dice.fm/event/6af5c77367063d00010fab5e
 END:VEVENT
 BEGIN:VEVENT
 UID:pubrec-2027-01-24-4pm-the-atrium-718-sessi@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270124T210000Z
 DTEND:20270125T000000Z
 SUMMARY:★ The Atrium: 718 Sessions with Danny Krivit @ Public Records
@@ -1774,7 +2013,7 @@ URL:https://link.dice.fm/Md1413bcb182
 END:VEVENT
 BEGIN:VEVENT
 UID:pubrec-2027-01-24-4pm-718-sessions-with-da@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270124T210000Z
 DTEND:20270125T000000Z
 SUMMARY:★ 718 Sessions with Danny Krivit @ Public Records
@@ -1791,7 +2030,7 @@ URL:https://link.dice.fm/Md1413bcb182
 END:VEVENT
 BEGIN:VEVENT
 UID:cmon-2027-01-24-10-30pm-freak-of-the-week@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270125T033000Z
 DTEND:20270125T063000Z
 SUMMARY:Freak of the Week @ C'mon Everybody
@@ -1806,7 +2045,7 @@ URL:https://link.dice.fm/Faecb9438bbf?pid=443c0988
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b00a8acbafb9000019d9ff5@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270126T013000Z
 DTEND:20270126T043000Z
 SUMMARY:Rev. Vince Anderson & The Love Choir! @ Union Pool
@@ -1825,7 +2064,7 @@ URL:https://dice.fm/event/6b00a8acbafb9000019d9ff5
 END:VEVENT
 BEGIN:VEVENT
 UID:pubrec-2027-01-27-6pm-junior-boys-the-gore@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270127T230000Z
 DTEND:20270128T020000Z
 SUMMARY:Junior Boys: 'The Gore' Screening + Listening Experience @ Public
@@ -1843,7 +2082,7 @@ URL:https://link.dice.fm/l1ffbdcb1acf
 END:VEVENT
 BEGIN:VEVENT
 UID:pubrec-2027-01-27-6pm-junior-boys@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270127T230000Z
 DTEND:20270128T020000Z
 SUMMARY:Junior Boys @ Public Records
@@ -1860,7 +2099,7 @@ URL:https://link.dice.fm/l1ffbdcb1acf
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-01-29-10-30pm-miss-bashful-live-fu@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270130T033000Z
 DTEND:20270130T063000Z
 SUMMARY:Miss Bashful (Live) Full Venue Takeover @ Elsewhere
@@ -1876,7 +2115,7 @@ URL:https://www.elsewhere.club/events/2002089160574
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-01-29-10-30pm-miss-bashful-live@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270130T033000Z
 DTEND:20270130T063000Z
 SUMMARY:Miss Bashful (Live) @ Elsewhere
@@ -1893,7 +2132,7 @@ URL:https://www.elsewhere.club/events/2002089160574
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-01-30-10-30pm-conrad-taylor-flash-@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270131T033000Z
 DTEND:20270131T063000Z
 SUMMARY:Conrad Taylor\, Flash Gea\, BKG: SANGARANG\, DIANTORO\, JAXX B2B 
@@ -1912,7 +2151,7 @@ URL:https://www.elsewhere.club/events/2005039334624
 END:VEVENT
 BEGIN:VEVENT
 UID:pubrec-2027-01-30-11pm-portable-t-wan-carlo@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270131T040000Z
 DTEND:20270131T070000Z
 SUMMARY:Portable\, T.Wan\, Carlos Souffront\, Scotia\, kels @ Public Reco
@@ -1930,7 +2169,7 @@ URL:https://link.dice.fm/vbd57edbe98f
 END:VEVENT
 BEGIN:VEVENT
 UID:cmon-2027-01-31-10-30pm-freak-of-the-week@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270201T033000Z
 DTEND:20270201T063000Z
 SUMMARY:Freak of the Week @ C'mon Everybody
@@ -1945,7 +2184,7 @@ URL:https://link.dice.fm/Ve2b10bb82bb?pid=443c0988
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6aff5623781e62000194d8b3@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270201T000000Z
 DTEND:20270201T030000Z
 SUMMARY:JOSEPH *3rd Night Added!* @ Union Pool
@@ -1962,7 +2201,7 @@ URL:https://dice.fm/event/6aff5623781e62000194d8b3
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b00a8accfcd400001643470@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270202T013000Z
 DTEND:20270202T043000Z
 SUMMARY:Rev. Vince Anderson & The Love Choir! @ Union Pool
@@ -1981,7 +2220,7 @@ URL:https://dice.fm/event/6b00a8accfcd400001643470
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-02-03-7pm-klangkarussell-live-@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270204T000000Z
 DTEND:20270204T030000Z
 SUMMARY:Klangkarussell Live: Americas 2027 Tour @ Elsewhere
@@ -1997,7 +2236,7 @@ URL:https://www.elsewhere.club/events/2003462722936
 END:VEVENT
 BEGIN:VEVENT
 UID:pubrec-2027-02-05-7pm-paige-su-katy-pinke@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270206T000000Z
 DTEND:20270206T030000Z
 SUMMARY:★ Paige Su\, Katy Pinke @ Public Records
@@ -2014,8 +2253,25 @@ DESCRIPTION:ARTIST / DJ: Paige Su & Katy Pinke\nEVENT: Paige Su\, Katy Pi
 URL:https://link.dice.fm/n891bbb0dcd4
 END:VEVENT
 BEGIN:VEVENT
+UID:hoy-2027-02-05-22-00-house-of-grooves-eli@show-bot
+DTSTAMP:20261219T193236Z
+DTSTART:20270206T030000Z
+DTEND:20270206T060000Z
+SUMMARY:★ House of Grooves: Eli Escobar All Night! @ House of Yes
+LOCATION:House of Yes\, 2 Wyckoff Ave\, Brooklyn\, NY 11237
+DESCRIPTION:ARTIST / DJ: Eli Escobar\nEVENT: House of Grooves: Eli Escoba
+ r All Night!\nVENUE: House of Yes\, 2 Wyckoff Ave\, Brooklyn\, NY 11237\
+ n\nTICKETS: price not shown on the venue's listing - check the link.\nTi
+ ckets / event page: https://calendar.houseofyes.org/e/KUx2SAYBQd\n\nLIST
+ EN:\nSpotify: https://open.spotify.com/search/Eli%20Escobar\nYouTube: ht
+ tps://www.youtube.com/results?search_query=Eli+Escobar\n\nWHY THIS PICK:
+  House of Grooves is a groove-focused night with Eli Escobar\, fitting t
+ he listener's love of fun\, funky\, old-school dance music. (match 8/10)
+URL:https://calendar.houseofyes.org/e/KUx2SAYBQd
+END:VEVENT
+BEGIN:VEVENT
 UID:elsewhere-2027-02-05-7pm-marian-hill-act-two-@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270206T000000Z
 DTEND:20270206T030000Z
 SUMMARY:Marian Hill ACT TWO: THE TOUR\, Terror Jr @ Elsewhere
@@ -2032,7 +2288,7 @@ URL:https://www.elsewhere.club/events/2000481742744
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6adf588e93b306000121c196@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270205T230000Z
 DTEND:20270206T020000Z
 SUMMARY:Crooked Fingers @ Saint Vitus
@@ -2050,7 +2306,7 @@ URL:https://dice.fm/event/6adf588e93b306000121c196
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-02-05-7pm-armlock-zachshots@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270206T000000Z
 DTEND:20270206T030000Z
 SUMMARY:Armlock\, Zachshots @ Elsewhere
@@ -2067,8 +2323,25 @@ DESCRIPTION:ARTIST / DJ: Armlock & Zachshots\nEVENT: Armlock\, Zachshots\
 URL:https://www.elsewhere.club/events/2004456923617
 END:VEVENT
 BEGIN:VEVENT
+UID:steel-2027-02-05-la-roux@show-bot
+DTSTAMP:20261219T193236Z
+DTSTART:20270206T000000Z
+DTEND:20270206T030000Z
+SUMMARY:La Roux @ Brooklyn Steel
+LOCATION:Brooklyn Steel\, 319 Frost St\, Brooklyn\, NY 11222
+DESCRIPTION:ARTIST / DJ: La Roux\nVENUE: Brooklyn Steel\, 319 Frost St\, 
+ Brooklyn\, NY 11222\n\nTICKETS: price not shown on the venue's listing -
+  check the link.\nTickets / event page: https://www.axs.com/events/16137
+ 79/la-roux-tickets?skin=brooklynsteel\n\nLISTEN:\nSpotify: https://open.
+ spotify.com/search/La%20Roux\nYouTube: https://www.youtube.com/results?s
+ earch_query=La+Roux\n\nWHY THIS PICK: Synth-pop with 80s dance and retro
+  hooks shares ground with Blondie and Sia\, and suits the listener's dis
+ co-friendly side. (match 6/10)
+URL:https://www.axs.com/events/1613779/la-roux-tickets?skin=brooklynsteel
+END:VEVENT
+BEGIN:VEVENT
 UID:elsewhere-2027-02-06-7pm-tara-clerkin-trio-el@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270207T000000Z
 DTEND:20270207T030000Z
 SUMMARY:Tara Clerkin Trio\, Eliana Glass @ Elsewhere
@@ -2085,7 +2358,7 @@ URL:https://www.elsewhere.club/events/2006077959178
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6ad6d6434e2c340001ecc3d4@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270207T000000Z
 DTEND:20270207T030000Z
 SUMMARY:Cowboy Chords\, Juliette Reilly\, Photosynth + MORE! @ Brooklyn M
@@ -2106,7 +2379,7 @@ URL:https://dice.fm/event/6ad6d6434e2c340001ecc3d4
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6b00a8ac7ecbbf000151b038@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270209T013000Z
 DTEND:20270209T043000Z
 SUMMARY:★ Rev. Vince Anderson & The Love Choir! @ Union Pool
@@ -2123,8 +2396,26 @@ DESCRIPTION:ARTIST / DJ: Rev. Vince Anderson & The Love Choir\nEVENT: Rev
 URL:https://dice.fm/event/6b00a8ac7ecbbf000151b038
 END:VEVENT
 BEGIN:VEVENT
+UID:steel-2027-02-11-dinosaur-jr@show-bot
+DTSTAMP:20261219T193236Z
+DTSTART:20270212T000000Z
+DTEND:20270212T030000Z
+SUMMARY:Dinosaur Jr. @ Brooklyn Steel
+LOCATION:Brooklyn Steel\, 319 Frost St\, Brooklyn\, NY 11222
+DESCRIPTION:ARTIST / DJ: Dinosaur Jr.\nVENUE: Brooklyn Steel\, 319 Frost 
+ St\, Brooklyn\, NY 11222\n\nTICKETS: price not shown on the venue's list
+ ing - check the link.\nTickets / event page: https://www.axs.com/events/
+ 1587767/dinosaur-jr-tickets?skin=brooklynsteel\n\nLISTEN:\nSpotify: http
+ s://open.spotify.com/search/Dinosaur%20Jr.\nYouTube: https://www.youtube
+ .com/results?search_query=Dinosaur+Jr.\n\nWHY THIS PICK: Dinosaur Jr.'s 
+ loud\, fuzzy guitar songwriting carries the spirit of Neil Young and Buf
+ falo Springfield\, both favorites here. (match 7/10)
+URL:https://www.axs.com/events/1587767/dinosaur-jr-tickets?skin=brooklyns
+ teel
+END:VEVENT
+BEGIN:VEVENT
 UID:dice-6b22af218561360001ccef5a@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270211T230000Z
 DTEND:20270212T020000Z
 SUMMARY:Sugarhill Records Reunion Tour ft. The Sugarhill Gang\, Kool Moe 
@@ -2146,7 +2437,7 @@ URL:https://dice.fm/event/6b22af218561360001ccef5a
 END:VEVENT
 BEGIN:VEVENT
 UID:sultan-2027-02-12-7pm-doll-parts-a-dolly-p@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270213T000000Z
 DTEND:20270213T030000Z
 SUMMARY:Doll Parts\, a Dolly Parton Cover Band @ The Sultan Room
@@ -2161,8 +2452,26 @@ DESCRIPTION:ARTIST / DJ: Doll Parts\nEVENT: Doll Parts\, a Dolly Parton C
 URL:https://link.dice.fm/Q5C044A98A93?pid=664BA370
 END:VEVENT
 BEGIN:VEVENT
+UID:steel-2027-02-12-dinosaur-jr@show-bot
+DTSTAMP:20261219T193236Z
+DTSTART:20270213T000000Z
+DTEND:20270213T030000Z
+SUMMARY:Dinosaur Jr. @ Brooklyn Steel
+LOCATION:Brooklyn Steel\, 319 Frost St\, Brooklyn\, NY 11222
+DESCRIPTION:ARTIST / DJ: Dinosaur Jr.\nVENUE: Brooklyn Steel\, 319 Frost 
+ St\, Brooklyn\, NY 11222\n\nTICKETS: price not shown on the venue's list
+ ing - check the link.\nTickets / event page: https://www.axs.com/events/
+ 1587768/dinosaur-jr-tickets?skin=brooklynsteel\n\nLISTEN:\nSpotify: http
+ s://open.spotify.com/search/Dinosaur%20Jr.\nYouTube: https://www.youtube
+ .com/results?search_query=Dinosaur+Jr.\n\nWHY THIS PICK: Dinosaur Jr.'s 
+ loud\, fuzzy guitar songwriting carries the spirit of Neil Young and Buf
+ falo Springfield\, both favorites here. (match 7/10)
+URL:https://www.axs.com/events/1587768/dinosaur-jr-tickets?skin=brooklyns
+ teel
+END:VEVENT
+BEGIN:VEVENT
 UID:sultan-2027-02-12-11pm-boots-valentine-s-go@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270213T040000Z
 DTEND:20270213T070000Z
 SUMMARY:Boots! Valentine's à Go-Go! @ The Sultan Room
@@ -2178,7 +2487,7 @@ URL:https://link.dice.fm/Q7E8CE7C24F9?pid=664BA370
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6ad793a171e63600018a8cdf@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270213T030000Z
 DTEND:20270213T060000Z
 SUMMARY:Modeselektor @ 314 Scholes Street
@@ -2197,7 +2506,7 @@ URL:https://dice.fm/event/6ad793a171e63600018a8cdf
 END:VEVENT
 BEGIN:VEVENT
 UID:dice-6af5c7e467063d000199eeba@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270213T190000Z
 DTEND:20270213T220000Z
 SUMMARY:New York Ski Lodge ft. AR/CO @ The Roof at Superior Ingredients
@@ -2214,8 +2523,25 @@ DESCRIPTION:ARTIST / DJ: AR/CO\nEVENT: New York Ski Lodge ft. AR/CO\nVENU
 URL:https://dice.fm/event/6af5c7e467063d000199eeba
 END:VEVENT
 BEGIN:VEVENT
+UID:hoy-2027-02-13-22-00-futch@show-bot
+DTSTAMP:20261219T193236Z
+DTSTART:20270214T030000Z
+DTEND:20270214T060000Z
+SUMMARY:FUTCH @ House of Yes
+LOCATION:House of Yes\, 2 Wyckoff Ave\, Brooklyn\, NY 11237
+DESCRIPTION:ARTIST / DJ: FUTCH\nVENUE: House of Yes\, 2 Wyckoff Ave\, Bro
+ oklyn\, NY 11237\n\nTICKETS: price not shown on the venue's listing - ch
+ eck the link.\nTickets / event page: https://calendar.houseofyes.org/e/N
+ 0y8S8cwfE\n\nLISTEN:\nSpotify: https://open.spotify.com/search/FUTCH\nYo
+ uTube: https://www.youtube.com/results?search_query=FUTCH\n\nWHY THIS PI
+ CK: A dance night with an electronic DJ that may suit the listener's tas
+ te for non-repetitive grooves\, though it's not a clear favorite match. 
+ (match 6/10)
+URL:https://calendar.houseofyes.org/e/N0y8S8cwfE
+END:VEVENT
+BEGIN:VEVENT
 UID:dice-6b00a8ac7ecbbf000151b037@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270216T013000Z
 DTEND:20270216T043000Z
 SUMMARY:★ Rev. Vince Anderson & The Love Choir! @ Union Pool
@@ -2233,7 +2559,7 @@ URL:https://dice.fm/event/6b00a8ac7ecbbf000151b037
 END:VEVENT
 BEGIN:VEVENT
 UID:pubrec-2027-02-19-6pm-new-york-records-and@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270219T230000Z
 DTEND:20270220T020000Z
 SUMMARY:New York Records and Culture with Frank Ramos @ Public Records
@@ -2249,7 +2575,7 @@ URL:https://link.dice.fm/wf538559e10d
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-02-19-10-30pm-purity-ring-dj-anama@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270220T033000Z
 DTEND:20270220T063000Z
 SUMMARY:Purity Ring (DJ)\, Anamanaguchi (DJ)\, Swordes (DJ)\, Dusqk @ Els
@@ -2266,8 +2592,45 @@ DESCRIPTION:ARTIST / DJ: Purity Ring & Anamanaguchi\nEVENT: Purity Ring (
 URL:https://www.elsewhere.club/events/2004684165303
 END:VEVENT
 BEGIN:VEVENT
+UID:hoy-2027-02-19-22-00-miki-beach-rodriguez@show-bot
+DTSTAMP:20261219T193236Z
+DTSTART:20270220T030000Z
+DTEND:20270220T060000Z
+SUMMARY:MIKI BEACH: Rodriguez Jr (Hybrid)\, Alex Cecil\, Blokhina\, Oba +
+  Flip\, Sebastien Das @ House of Yes
+LOCATION:House of Yes\, 2 Wyckoff Ave\, Brooklyn\, NY 11237
+DESCRIPTION:ARTIST / DJ: Rodriguez Jr & Alex Cecil\nEVENT: MIKI BEACH: Ro
+ driguez Jr (Hybrid)\, Alex Cecil\, Blokhina\, Oba + Flip\, Sebastien Das
+ \nVENUE: House of Yes\, 2 Wyckoff Ave\, Brooklyn\, NY 11237\n\nTICKETS: 
+ price not shown on the venue's listing - check the link.\nTickets / even
+ t page: https://calendar.houseofyes.org/e/lCov2IxzbX\n\nLISTEN:\nSpotify
+ : https://open.spotify.com/search/Rodriguez%20Jr%20%26%20Alex%20Cecil\nY
+ ouTube: https://www.youtube.com/results?search_query=Rodriguez+Jr+%26+Al
+ ex+Cecil\n\nWHY THIS PICK: A multi-DJ hybrid house and techno night that
+  may include some non-repetitive grooves but leans toward styles this li
+ stener dislikes. (match 6/10)
+URL:https://calendar.houseofyes.org/e/lCov2IxzbX
+END:VEVENT
+BEGIN:VEVENT
+UID:hoy-2027-02-20-22-00-glitterbox-nyc@show-bot
+DTSTAMP:20261219T193236Z
+DTSTART:20270221T030000Z
+DTEND:20270221T060000Z
+SUMMARY:★ Glitterbox NYC @ House of Yes
+LOCATION:House of Yes\, 2 Wyckoff Ave\, Brooklyn\, NY 11237
+DESCRIPTION:ARTIST / DJ: Glitterbox NYC\nVENUE: House of Yes\, 2 Wyckoff 
+ Ave\, Brooklyn\, NY 11237\n\nTICKETS: price not shown on the venue's lis
+ ting - check the link.\nTickets / event page: https://calendar.houseofye
+ s.org/e/ubODJ8drwd\n\nLISTEN:\nSpotify: https://open.spotify.com/search/
+ Glitterbox%20NYC\nYouTube: https://www.youtube.com/results?search_query=
+ Glitterbox+NYC\n\nWHY THIS PICK: Glitterbox is a nu-disco and 70s-style 
+ disco night\, matching this listener's love of disco and old-school fun 
+ dance music. (match 10/10)
+URL:https://calendar.houseofyes.org/e/ubODJ8drwd
+END:VEVENT
+BEGIN:VEVENT
 UID:pubrec-2027-02-20-7pm-laraaji-imal-gnawa@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270221T000000Z
 DTEND:20270221T030000Z
 SUMMARY:Laraaji & Imal Gnawa @ Public Records
@@ -2282,8 +2645,26 @@ DESCRIPTION:ARTIST / DJ: Laraaji & Imal Gnawa\nVENUE: Public Records\, 23
 URL:https://link.dice.fm/od9ebe0d3662
 END:VEVENT
 BEGIN:VEVENT
+UID:steel-2027-02-20-nu-genea@show-bot
+DTSTAMP:20261219T193236Z
+DTSTART:20270221T000000Z
+DTEND:20270221T030000Z
+SUMMARY:Nu Genea @ Brooklyn Steel
+LOCATION:Brooklyn Steel\, 319 Frost St\, Brooklyn\, NY 11222
+DESCRIPTION:ARTIST / DJ: Nu Genea\nVENUE: Brooklyn Steel\, 319 Frost St\,
+  Brooklyn\, NY 11222\n\nTICKETS: price not shown on the venue's listing 
+ - check the link.\nTickets / event page: https://www.axs.com/events/1705
+ 126/nu-genea-tickets?skin=brooklynsteel\n\nLISTEN:\nSpotify: https://ope
+ n.spotify.com/search/Nu%20Genea\nYouTube: https://www.youtube.com/result
+ s?search_query=Nu+Genea\n\nWHY THIS PICK: Nu Genea's Italo-disco and nu-
+ disco grooves echo the 70s disco and old-school dance energy this listen
+ er loves. (match 7/10)
+URL:https://www.axs.com/events/1705126/nu-genea-tickets?skin=brooklynstee
+ l
+END:VEVENT
+BEGIN:VEVENT
 UID:elsewhere-2027-02-20-10pm-elsewhere-x-h0l0-jac@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270221T030000Z
 DTEND:20270221T060000Z
 SUMMARY:Elsewhere x H0L0: Jacques Greene @ H0L0 @ Elsewhere
@@ -2299,7 +2680,7 @@ URL:https://www.elsewhere.club/events/2004252800078
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-02-25-7pm-mormor@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270226T000000Z
 DTEND:20270226T030000Z
 SUMMARY:MorMor @ Elsewhere
@@ -2314,8 +2695,71 @@ DESCRIPTION:ARTIST / DJ: MorMor\nVENUE: Elsewhere\, 599 Johnson Ave\, Bro
 URL:https://www.elsewhere.club/events/2003620055522
 END:VEVENT
 BEGIN:VEVENT
+UID:steel-2027-03-04-michael-shannon-jaso@show-bot
+DTSTAMP:20261219T193236Z
+DTSTART:20270304T230000Z
+DTEND:20270305T020000Z
+SUMMARY:Michael Shannon & Jason Narducy and Friends play R.E.M.'s Documen
+ t @ Brooklyn Steel
+LOCATION:Brooklyn Steel\, 319 Frost St\, Brooklyn\, NY 11222
+DESCRIPTION:ARTIST / DJ: Michael Shannon & Jason Narducy\nEVENT: Michael 
+ Shannon & Jason Narducy and Friends play R.E.M.'s Document\nVENUE: Brook
+ lyn Steel\, 319 Frost St\, Brooklyn\, NY 11222\n\nTICKETS: price not sho
+ wn on the venue's listing - check the link.\nTickets / event page: https
+ ://www.axs.com/events/1636717/michael-shannon-jason-narducy-and-friends-
+ play-r-e-m-s-document-tickets?skin=brooklynsteel\n\nLISTEN:\nSpotify: ht
+ tps://open.spotify.com/search/Michael%20Shannon%20%26%20Jason%20Narducy\
+ nYouTube: https://www.youtube.com/results?search_query=Michael+Shannon+%
+ 26+Jason+Narducy\n\nWHY THIS PICK: Playing R.E.M.'s Document brings jang
+ ly 80s alternative songwriting close to Buffalo Springfield\, Big Thief\
+ , and Velvet Underground. (match 7/10)
+URL:https://www.axs.com/events/1636717/michael-shannon-jason-narducy-and-
+ friends-play-r-e-m-s-document-tickets?skin=brooklynsteel
+END:VEVENT
+BEGIN:VEVENT
+UID:steel-2027-03-05-michael-shannon-jaso@show-bot
+DTSTAMP:20261219T193236Z
+DTSTART:20270305T230000Z
+DTEND:20270306T020000Z
+SUMMARY:Michael Shannon & Jason Narducy and Friends play R.E.M.’s Docum
+ ent @ Brooklyn Steel
+LOCATION:Brooklyn Steel\, 319 Frost St\, Brooklyn\, NY 11222
+DESCRIPTION:ARTIST / DJ: Michael Shannon & Jason Narducy\nEVENT: Michael 
+ Shannon & Jason Narducy and Friends play R.E.M.’s Document\nVENUE: Bro
+ oklyn Steel\, 319 Frost St\, Brooklyn\, NY 11222\n\nTICKETS: price not s
+ hown on the venue's listing - check the link.\nTickets / event page: htt
+ ps://www.axs.com/events/1636844/michael-shannon-jason-narducy-and-friend
+ s-play-rems-document-tickets?skin=brooklynsteel\n\nLISTEN:\nSpotify: htt
+ ps://open.spotify.com/search/Michael%20Shannon%20%26%20Jason%20Narducy\n
+ YouTube: https://www.youtube.com/results?search_query=Michael+Shannon+%2
+ 6+Jason+Narducy\n\nWHY THIS PICK: Playing R.E.M.'s Document brings jangl
+ y 80s alternative songwriting close to Buffalo Springfield\, Big Thief\,
+  and Velvet Underground. (match 7/10)
+URL:https://www.axs.com/events/1636844/michael-shannon-jason-narducy-and-
+ friends-play-rems-document-tickets?skin=brooklynsteel
+END:VEVENT
+BEGIN:VEVENT
+UID:hoy-2027-03-05-22-00-house-of-yes-x-close@show-bot
+DTSTAMP:20261219T193236Z
+DTSTART:20270306T030000Z
+DTEND:20270306T060000Z
+SUMMARY:HOUSE OF YES X CLOSED SESSIONS X ONHELL PRESENT: ONHELL's Chosen 
+ Family Album Partyyy Tour! @ House of Yes
+LOCATION:House of Yes\, 2 Wyckoff Ave\, Brooklyn\, NY 11237
+DESCRIPTION:ARTIST / DJ: ONHELL\nEVENT: HOUSE OF YES X CLOSED SESSIONS X 
+ ONHELL PRESENT: ONHELL's Chosen Family Album Partyyy Tour!\nVENUE: House
+  of Yes\, 2 Wyckoff Ave\, Brooklyn\, NY 11237\n\nTICKETS: price not show
+ n on the venue's listing - check the link.\nTickets / event page: https:
+ //calendar.houseofyes.org/e/eV37lUNYoP\n\nLISTEN:\nSpotify: https://open
+ .spotify.com/search/ONHELL\nYouTube: https://www.youtube.com/results?sea
+ rch_query=ONHELL\n\nWHY THIS PICK: An album party tour with electronic a
+ nd pop-leaning acts that only partly matches the listener's taste for fu
+ nky\, non-repetitive dance music. (match 6/10)
+URL:https://calendar.houseofyes.org/e/eV37lUNYoP
+END:VEVENT
+BEGIN:VEVENT
 UID:pubrec-2027-03-06-7pm-sinkane-he-s-gone-al@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270307T000000Z
 DTEND:20270307T030000Z
 SUMMARY:★ Sinkane: 'He's Gone' Album Release Show @ Public Records
@@ -2331,7 +2775,7 @@ URL:https://link.dice.fm/N9602496adeb
 END:VEVENT
 BEGIN:VEVENT
 UID:pubrec-2027-03-06-7pm-sinkane@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270307T000000Z
 DTEND:20270307T030000Z
 SUMMARY:★ Sinkane @ Public Records
@@ -2347,7 +2791,7 @@ URL:https://link.dice.fm/N9602496adeb
 END:VEVENT
 BEGIN:VEVENT
 UID:sultan-2027-03-06-7pm-the-criticals@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270307T000000Z
 DTEND:20270307T030000Z
 SUMMARY:The Criticals @ The Sultan Room
@@ -2362,7 +2806,7 @@ URL:https://link.dice.fm/I847DC316F9C?pid=664BA370
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-03-10-7pm-pivot-gang-all-my-fr@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270311T000000Z
 DTEND:20270311T030000Z
 SUMMARY:★ Pivot Gang - All My Friends Tour @ Elsewhere
@@ -2378,7 +2822,7 @@ URL:https://www.elsewhere.club/events/2004084784539
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-03-12-7pm-islandman@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270313T000000Z
 DTEND:20270313T030000Z
 SUMMARY:islandman @ Elsewhere
@@ -2394,7 +2838,7 @@ URL:https://www.elsewhere.club/events/2004131655732
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-03-13-10-30pm-eli-fur-live-hybrid@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270314T033000Z
 DTEND:20270314T063000Z
 SUMMARY:Eli & Fur (Live Hybrid) @ Elsewhere
@@ -2409,8 +2853,79 @@ DESCRIPTION:ARTIST / DJ: Eli & Fur\nEVENT: Eli & Fur (Live Hybrid)\nVENUE
 URL:https://www.elsewhere.club/events/2006341990904
 END:VEVENT
 BEGIN:VEVENT
+UID:steel-2027-03-18-gang-of-youths@show-bot
+DTSTAMP:20261219T193236Z
+DTSTART:20270318T230000Z
+DTEND:20270319T020000Z
+SUMMARY:Gang of Youths @ Brooklyn Steel
+LOCATION:Brooklyn Steel\, 319 Frost St\, Brooklyn\, NY 11222
+DESCRIPTION:ARTIST / DJ: Gang of Youths\nVENUE: Brooklyn Steel\, 319 Fros
+ t St\, Brooklyn\, NY 11222\n\nTICKETS: price not shown on the venue's li
+ sting - check the link.\nTickets / event page: https://www.axs.com/event
+ s/1695638/gang-of-youths-tickets?skin=brooklynsteel\n\nLISTEN:\nSpotify:
+  https://open.spotify.com/search/Gang%20of%20Youths\nYouTube: https://ww
+ w.youtube.com/results?search_query=Gang+of+Youths\n\nWHY THIS PICK: Gang
+  of Youths' anthemic\, emotive rock has a Springsteen-like sweep that ov
+ erlaps with Van Morrison and Leonard Cohen's heart. (match 6/10)
+URL:https://www.axs.com/events/1695638/gang-of-youths-tickets?skin=brookl
+ ynsteel
+END:VEVENT
+BEGIN:VEVENT
+UID:hoy-2027-03-19-22-00-futch@show-bot
+DTSTAMP:20261219T193236Z
+DTSTART:20270320T020000Z
+DTEND:20270320T050000Z
+SUMMARY:FUTCH @ House of Yes
+LOCATION:House of Yes\, 2 Wyckoff Ave\, Brooklyn\, NY 11237
+DESCRIPTION:ARTIST / DJ: FUTCH\nVENUE: House of Yes\, 2 Wyckoff Ave\, Bro
+ oklyn\, NY 11237\n\nTICKETS: price not shown on the venue's listing - ch
+ eck the link.\nTickets / event page: https://calendar.houseofyes.org/e/4
+ hUZmjE2if\n\nLISTEN:\nSpotify: https://open.spotify.com/search/FUTCH\nYo
+ uTube: https://www.youtube.com/results?search_query=FUTCH\n\nWHY THIS PI
+ CK: A dance night with an electronic DJ that may suit the listener's tas
+ te for non-repetitive grooves\, though it's not a clear favorite match. 
+ (match 6/10)
+URL:https://calendar.houseofyes.org/e/4hUZmjE2if
+END:VEVENT
+BEGIN:VEVENT
+UID:steel-2027-03-22-blondshell@show-bot
+DTSTAMP:20261219T193236Z
+DTSTART:20270322T230000Z
+DTEND:20270323T020000Z
+SUMMARY:Blondshell @ Brooklyn Steel
+LOCATION:Brooklyn Steel\, 319 Frost St\, Brooklyn\, NY 11222
+DESCRIPTION:ARTIST / DJ: Blondshell\nVENUE: Brooklyn Steel\, 319 Frost St
+ \, Brooklyn\, NY 11222\n\nTICKETS: price not shown on the venue's listin
+ g - check the link.\nTickets / event page: https://www.axs.com/events/14
+ 48392/blondshell-tickets?skin=brooklynsteel\n\nLISTEN:\nSpotify: https:/
+ /open.spotify.com/search/Blondshell\nYouTube: https://www.youtube.com/re
+ sults?search_query=Blondshell\n\nWHY THIS PICK: Blondshell's raw\, confe
+ ssional alt-rock recalls Liz Phair and the Velvet Underground's edge\, b
+ oth favorites of this listener. (match 7/10)
+URL:https://www.axs.com/events/1448392/blondshell-tickets?skin=brooklynst
+ eel
+END:VEVENT
+BEGIN:VEVENT
+UID:steel-2027-03-24-wasia-project@show-bot
+DTSTAMP:20261219T193236Z
+DTSTART:20270324T230000Z
+DTEND:20270325T020000Z
+SUMMARY:★ Wasia Project @ Brooklyn Steel
+LOCATION:Brooklyn Steel\, 319 Frost St\, Brooklyn\, NY 11222
+DESCRIPTION:ARTIST / DJ: Wasia Project\nVENUE: Brooklyn Steel\, 319 Frost
+  St\, Brooklyn\, NY 11222\n\nTICKETS: price not shown on the venue's lis
+ ting - check the link.\nTickets / event page: https://www.axs.com/events
+ /1617570/wasia-project-tickets?skin=brooklynsteel\n\nLISTEN:\nSpotify: h
+ ttps://open.spotify.com/search/Wasia%20Project\nYouTube: https://www.you
+ tube.com/results?search_query=Wasia+Project\n\nWHY THIS PICK: Wasia Proj
+ ect's Ethiopian-inflected jazz and soul connects directly to Akalé Wub
+ é and Girma Bèyènè on this listener's list. (match 8/10)
+URL:https://www.axs.com/events/1617570/wasia-project-tickets?skin=brookly
+ nsteel
+END:VEVENT
+BEGIN:VEVENT
 UID:bam-2027-03-24--remote-hoods@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270325T000000Z
 DTEND:20270325T030000Z
 SUMMARY:Remote Hoods @ BAM (Brooklyn Academy of Music)
@@ -2429,7 +2944,7 @@ URL:https://commerce.bam.org/production/58713
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-03-26-7pm-priya-ragu@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270326T230000Z
 DTEND:20270327T020000Z
 SUMMARY:Priya Ragu @ Elsewhere
@@ -2444,8 +2959,60 @@ DESCRIPTION:ARTIST / DJ: Priya Ragu\nVENUE: Elsewhere\, 599 Johnson Ave\,
 URL:https://www.elsewhere.club/events/2004128910521
 END:VEVENT
 BEGIN:VEVENT
+UID:hoy-2027-03-26-22-00-house-of-bass-maddy-@show-bot
+DTSTAMP:20261219T193236Z
+DTSTART:20270327T020000Z
+DTEND:20270327T050000Z
+SUMMARY:House of Bass: Maddy O'Neal + More TBA! @ House of Yes
+LOCATION:House of Yes\, 2 Wyckoff Ave\, Brooklyn\, NY 11237
+DESCRIPTION:ARTIST / DJ: Maddy O'Neal\nEVENT: House of Bass: Maddy O'Neal
+  + More TBA!\nVENUE: House of Yes\, 2 Wyckoff Ave\, Brooklyn\, NY 11237\
+ n\nTICKETS: price not shown on the venue's listing - check the link.\nTi
+ ckets / event page: https://calendar.houseofyes.org/e/Eum7p8Np4h\n\nLIST
+ EN:\nSpotify: https://open.spotify.com/search/Maddy%20O%27Neal\nYouTube:
+  https://www.youtube.com/results?search_query=Maddy+O%27Neal\n\nWHY THIS
+  PICK: A bass-focused night with Maddy O'Neal that may offer some groove
+ s but leans toward heavier styles than this listener prefers. (match 6/1
+ 0)
+URL:https://calendar.houseofyes.org/e/Eum7p8Np4h
+END:VEVENT
+BEGIN:VEVENT
+UID:steel-2027-03-31-calema@show-bot
+DTSTAMP:20261219T193236Z
+DTSTART:20270331T230000Z
+DTEND:20270401T020000Z
+SUMMARY:★ Calema @ Brooklyn Steel
+LOCATION:Brooklyn Steel\, 319 Frost St\, Brooklyn\, NY 11222
+DESCRIPTION:ARTIST / DJ: Calema\nVENUE: Brooklyn Steel\, 319 Frost St\, B
+ rooklyn\, NY 11222\n\nTICKETS: price not shown on the venue's listing - 
+ check the link.\nTickets / event page: https://www.axs.com/events/160697
+ 0/calema-tickets?skin=brooklynsteel\n\nLISTEN:\nSpotify: https://open.sp
+ otify.com/search/Calema\nYouTube: https://www.youtube.com/results?search
+ _query=Calema\n\nWHY THIS PICK: Calema's Lusophone Afro-Latin fusion fit
+ s the listener's love of Flavia Coelho\, Biga*Ranx\, and Toots & The May
+ tals. (match 8/10)
+URL:https://www.axs.com/events/1606970/calema-tickets?skin=brooklynsteel
+END:VEVENT
+BEGIN:VEVENT
+UID:steel-2027-04-01-beirut@show-bot
+DTSTAMP:20261219T193236Z
+DTSTART:20270401T230000Z
+DTEND:20270402T020000Z
+SUMMARY:Beirut @ Brooklyn Steel
+LOCATION:Brooklyn Steel\, 319 Frost St\, Brooklyn\, NY 11222
+DESCRIPTION:ARTIST / DJ: Beirut\nVENUE: Brooklyn Steel\, 319 Frost St\, B
+ rooklyn\, NY 11222\n\nTICKETS: price not shown on the venue's listing - 
+ check the link.\nTickets / event page: https://www.axs.com/events/173098
+ 8/beirut-tickets?skin=brooklynsteel\n\nLISTEN:\nSpotify: https://open.sp
+ otify.com/search/Beirut\nYouTube: https://www.youtube.com/results?search
+ _query=Beirut\n\nWHY THIS PICK: Beirut's folk-pop with horns and Mediter
+ ranean color suits the listener's love of Jaime Roos\, Silvio Rodríguez
+ \, and Paul Simon. (match 7/10)
+URL:https://www.axs.com/events/1730988/beirut-tickets?skin=brooklynsteel
+END:VEVENT
+BEGIN:VEVENT
 UID:elsewhere-2027-04-01-7pm-elsewhere-presents-a@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270401T230000Z
 DTEND:20270402T020000Z
 SUMMARY:Elsewhere Presents: AKRIILA @ Knockdown Center @ Elsewhere
@@ -2460,8 +3027,42 @@ DESCRIPTION:ARTIST / DJ: AKRIILA\nEVENT: Elsewhere Presents: AKRIILA @ Kn
 URL:https://www.elsewhere.club/events
 END:VEVENT
 BEGIN:VEVENT
+UID:steel-2027-04-02-beirut@show-bot
+DTSTAMP:20261219T193236Z
+DTSTART:20270402T230000Z
+DTEND:20270403T020000Z
+SUMMARY:Beirut @ Brooklyn Steel
+LOCATION:Brooklyn Steel\, 319 Frost St\, Brooklyn\, NY 11222
+DESCRIPTION:ARTIST / DJ: Beirut\nVENUE: Brooklyn Steel\, 319 Frost St\, B
+ rooklyn\, NY 11222\n\nTICKETS: price not shown on the venue's listing - 
+ check the link.\nTickets / event page: https://www.axs.com/events/159882
+ 0/beirut-tickets?skin=brooklynsteel\n\nLISTEN:\nSpotify: https://open.sp
+ otify.com/search/Beirut\nYouTube: https://www.youtube.com/results?search
+ _query=Beirut\n\nWHY THIS PICK: Beirut's folk-pop with horns and Mediter
+ ranean color suits the listener's love of Jaime Roos\, Silvio Rodríguez
+ \, and Paul Simon. (match 7/10)
+URL:https://www.axs.com/events/1598820/beirut-tickets?skin=brooklynsteel
+END:VEVENT
+BEGIN:VEVENT
+UID:steel-2027-04-03-beirut@show-bot
+DTSTAMP:20261219T193236Z
+DTSTART:20270403T230000Z
+DTEND:20270404T020000Z
+SUMMARY:Beirut @ Brooklyn Steel
+LOCATION:Brooklyn Steel\, 319 Frost St\, Brooklyn\, NY 11222
+DESCRIPTION:ARTIST / DJ: Beirut\nVENUE: Brooklyn Steel\, 319 Frost St\, B
+ rooklyn\, NY 11222\n\nTICKETS: price not shown on the venue's listing - 
+ check the link.\nTickets / event page: https://www.axs.com/events/160068
+ 6/beirut-tickets?skin=brooklynsteel\n\nLISTEN:\nSpotify: https://open.sp
+ otify.com/search/Beirut\nYouTube: https://www.youtube.com/results?search
+ _query=Beirut\n\nWHY THIS PICK: Beirut's folk-pop with horns and Mediter
+ ranean color suits the listener's love of Jaime Roos\, Silvio Rodríguez
+ \, and Paul Simon. (match 7/10)
+URL:https://www.axs.com/events/1600686/beirut-tickets?skin=brooklynsteel
+END:VEVENT
+BEGIN:VEVENT
 UID:elsewhere-2027-04-03-10-30pm-young-franco-special@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270404T023000Z
 DTEND:20270404T053000Z
 SUMMARY:Young Franco + special guests TBA @ Elsewhere
@@ -2477,7 +3078,7 @@ URL:https://www.elsewhere.club/events/2006757394387
 END:VEVENT
 BEGIN:VEVENT
 UID:bam-2027-04-09--word-sound-power-202@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270410T000000Z
 DTEND:20270410T030000Z
 SUMMARY:Word. Sound. Power. 2027 @ BAM (Brooklyn Academy of Music)
@@ -2496,7 +3097,7 @@ URL:https://commerce.bam.org/production/58732
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-04-10-7pm-itsarius-lynnic@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270410T230000Z
 DTEND:20270411T020000Z
 SUMMARY:ItsArius + Lynnic @ Elsewhere
@@ -2511,8 +3112,27 @@ DESCRIPTION:ARTIST / DJ: ItsArius & Lynnic\nEVENT: ItsArius + Lynnic\nVEN
 URL:https://www.elsewhere.club/events/2005991117432
 END:VEVENT
 BEGIN:VEVENT
+UID:steel-2027-04-10-goldie-boutilier@show-bot
+DTSTAMP:20261219T193236Z
+DTSTART:20270410T230000Z
+DTEND:20270411T020000Z
+SUMMARY:Goldie Boutilier @ Brooklyn Steel
+LOCATION:Brooklyn Steel\, 319 Frost St\, Brooklyn\, NY 11222
+DESCRIPTION:ARTIST / DJ: Goldie Boutilier\nVENUE: Brooklyn Steel\, 319 Fr
+ ost St\, Brooklyn\, NY 11222\n\nTICKETS: price not shown on the venue's 
+ listing - check the link.\nTickets / event page: https://www.axs.com/eve
+ nts/1648194/goldie-boutilier-tickets?skin=brooklynsteel\n\nLISTEN:\nSpot
+ ify: https://open.spotify.com/search/Goldie%20Boutilier\nYouTube: https:
+ //www.youtube.com/results?search_query=Goldie+Boutilier\n\nWHY THIS PICK
+ : Goldie Boutilier's intimate folk-pop songwriting has some kinship with
+  John Prine and Joni-style storytelling this listener enjoys. (match 6/1
+ 0)
+URL:https://www.axs.com/events/1648194/goldie-boutilier-tickets?skin=broo
+ klynsteel
+END:VEVENT
+BEGIN:VEVENT
 UID:sultan-2027-04-14-7pm-uncle-strut-presents@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270414T230000Z
 DTEND:20270415T020000Z
 SUMMARY:Uncle Strut Presents: Until the Sun Comes Up Tour @ The Sultan Ro
@@ -2529,7 +3149,7 @@ URL:https://link.dice.fm/RB29791072E1?pid=664BA370
 END:VEVENT
 BEGIN:VEVENT
 UID:sultan-2027-04-21-8pm-gyedu-blay-ambolley-@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270422T000000Z
 DTEND:20270422T030000Z
 SUMMARY:★ Gyedu-Blay Ambolley\, Super Yamba Band @ The Sultan Room
@@ -2546,7 +3166,7 @@ URL:https://link.dice.fm/N5C7D7B01CA5?pid=664BA370
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-04-21-7pm-valencia-grace@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270421T230000Z
 DTEND:20270422T020000Z
 SUMMARY:Valencia Grace @ Elsewhere
@@ -2562,7 +3182,7 @@ URL:https://www.elsewhere.club/events/1993630171510
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-04-23-10-30pm-quest-extended-set@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270424T023000Z
 DTEND:20270424T053000Z
 SUMMARY:Quest (Extended Set) @ Elsewhere
@@ -2577,8 +3197,25 @@ DESCRIPTION:ARTIST / DJ: Quest\nEVENT: Quest (Extended Set)\nVENUE: Elsew
 URL:https://www.elsewhere.club/events/2005988506623
 END:VEVENT
 BEGIN:VEVENT
+UID:hoy-2027-04-24-22-00-glitterbox-nyc@show-bot
+DTSTAMP:20261219T193236Z
+DTSTART:20270425T020000Z
+DTEND:20270425T050000Z
+SUMMARY:★ Glitterbox NYC @ House of Yes
+LOCATION:House of Yes\, 2 Wyckoff Ave\, Brooklyn\, NY 11237
+DESCRIPTION:ARTIST / DJ: Glitterbox NYC\nVENUE: House of Yes\, 2 Wyckoff 
+ Ave\, Brooklyn\, NY 11237\n\nTICKETS: price not shown on the venue's lis
+ ting - check the link.\nTickets / event page: https://calendar.houseofye
+ s.org/e/g0RkcXKZm4\n\nLISTEN:\nSpotify: https://open.spotify.com/search/
+ Glitterbox%20NYC\nYouTube: https://www.youtube.com/results?search_query=
+ Glitterbox+NYC\n\nWHY THIS PICK: Glitterbox is a nu-disco and 70s-style 
+ disco night\, matching this listener's love of disco and old-school fun 
+ dance music. (match 10/10)
+URL:https://calendar.houseofyes.org/e/g0RkcXKZm4
+END:VEVENT
+BEGIN:VEVENT
 UID:elsewhere-2027-04-28-7pm-fat-dog@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270428T230000Z
 DTEND:20270429T020000Z
 SUMMARY:Fat Dog @ Elsewhere
@@ -2593,7 +3230,7 @@ URL:https://www.elsewhere.club/events/2005653752364
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-04-30-7pm-yeidry@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270430T230000Z
 DTEND:20270501T020000Z
 SUMMARY:Yeidry @ Elsewhere
@@ -2608,7 +3245,7 @@ URL:https://www.elsewhere.club/events/2003212348058
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-04-30-7pm-ye-dry@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270430T230000Z
 DTEND:20270501T020000Z
 SUMMARY:YEИDRY @ Elsewhere
@@ -2624,8 +3261,25 @@ DESCRIPTION:ARTIST / DJ: YEИDRY\nVENUE: Elsewhere\, 599 Johnson Ave\, Br
 URL:https://www.elsewhere.club/events/2003212348058
 END:VEVENT
 BEGIN:VEVENT
+UID:hoy-2027-05-07-22-00-house-of-grooves-eli@show-bot
+DTSTAMP:20261219T193236Z
+DTSTART:20270508T020000Z
+DTEND:20270508T050000Z
+SUMMARY:★ House of Grooves: Eli Escobar All Night! @ House of Yes
+LOCATION:House of Yes\, 2 Wyckoff Ave\, Brooklyn\, NY 11237
+DESCRIPTION:ARTIST / DJ: Eli Escobar\nEVENT: House of Grooves: Eli Escoba
+ r All Night!\nVENUE: House of Yes\, 2 Wyckoff Ave\, Brooklyn\, NY 11237\
+ n\nTICKETS: price not shown on the venue's listing - check the link.\nTi
+ ckets / event page: https://calendar.houseofyes.org/e/1OUEU102bJ\n\nLIST
+ EN:\nSpotify: https://open.spotify.com/search/Eli%20Escobar\nYouTube: ht
+ tps://www.youtube.com/results?search_query=Eli+Escobar\n\nWHY THIS PICK:
+  House of Grooves is a groove-focused night with Eli Escobar\, fitting t
+ he listener's love of fun\, funky\, old-school dance music. (match 8/10)
+URL:https://calendar.houseofyes.org/e/1OUEU102bJ
+END:VEVENT
+BEGIN:VEVENT
 UID:elsewhere-2027-05-11-7pm-dillom@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270511T230000Z
 DTEND:20270512T020000Z
 SUMMARY:★ Dillom @ Elsewhere
@@ -2640,8 +3294,44 @@ DESCRIPTION:ARTIST / DJ: Dillom\nVENUE: Elsewhere\, 599 Johnson Ave\, Bro
 URL:https://www.elsewhere.club/events/2003463051920
 END:VEVENT
 BEGIN:VEVENT
+UID:steel-2027-05-22-ocean-alley@show-bot
+DTSTAMP:20261219T193236Z
+DTSTART:20270522T230000Z
+DTEND:20270523T020000Z
+SUMMARY:Ocean Alley @ Brooklyn Steel
+LOCATION:Brooklyn Steel\, 319 Frost St\, Brooklyn\, NY 11222
+DESCRIPTION:ARTIST / DJ: Ocean Alley\nVENUE: Brooklyn Steel\, 319 Frost S
+ t\, Brooklyn\, NY 11222\n\nTICKETS: price not shown on the venue's listi
+ ng - check the link.\nTickets / event page: https://www.axs.com/events/1
+ 674997/ocean-alley-tickets?skin=brooklynsteel\n\nLISTEN:\nSpotify: https
+ ://open.spotify.com/search/Ocean%20Alley\nYouTube: https://www.youtube.c
+ om/results?search_query=Ocean+Alley\n\nWHY THIS PICK: Its laid-back regg
+ ae and surf-rock grooves echo Toots & The Maytals and Jimmy Reed\, thoug
+ h the large hall is less intimate than this listener prefers. (match 6/1
+ 0)
+URL:https://www.axs.com/events/1674997/ocean-alley-tickets?skin=brooklyns
+ teel
+END:VEVENT
+BEGIN:VEVENT
+UID:steel-2027-06-18-whitney@show-bot
+DTSTAMP:20261219T193236Z
+DTSTART:20270618T230000Z
+DTEND:20270619T020000Z
+SUMMARY:Whitney @ Brooklyn Steel
+LOCATION:Brooklyn Steel\, 319 Frost St\, Brooklyn\, NY 11222
+DESCRIPTION:ARTIST / DJ: Whitney\nVENUE: Brooklyn Steel\, 319 Frost St\, 
+ Brooklyn\, NY 11222\n\nTICKETS: price not shown on the venue's listing -
+  check the link.\nTickets / event page: https://www.axs.com/events/16944
+ 27/whitney-tickets?skin=brooklynsteel\n\nLISTEN:\nSpotify: https://open.
+ spotify.com/search/Whitney\nYouTube: https://www.youtube.com/results?sea
+ rch_query=Whitney\n\nWHY THIS PICK: Whitney's warm\, retro soft-rock and
+  soul sound resembles Van Morrison\, Elton John\, and Stevie Wonder\, th
+ ough the big room is a drawback. (match 7/10)
+URL:https://www.axs.com/events/1694427/whitney-tickets?skin=brooklynsteel
+END:VEVENT
+BEGIN:VEVENT
 UID:fhs-2027-06-19-big-thief@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270619T213000Z
 DTEND:20270620T003000Z
 SUMMARY:★ BIG THIEF @ Forest Hills Stadium
@@ -2657,8 +3347,26 @@ DESCRIPTION:ARTIST / DJ: BIG THIEF\nVENUE: Forest Hills Stadium\, 1 Tenni
 URL:https://www.axs.com/events/1695440/big-thief-tickets?skin=foresthills
 END:VEVENT
 BEGIN:VEVENT
+UID:steel-2027-06-24-joshua-slone@show-bot
+DTSTAMP:20261219T193236Z
+DTSTART:20270624T223000Z
+DTEND:20270625T013000Z
+SUMMARY:Joshua Slone @ Brooklyn Steel
+LOCATION:Brooklyn Steel\, 319 Frost St\, Brooklyn\, NY 11222
+DESCRIPTION:ARTIST / DJ: Joshua Slone\nVENUE: Brooklyn Steel\, 319 Frost 
+ St\, Brooklyn\, NY 11222\n\nTICKETS: price not shown on the venue's list
+ ing - check the link.\nTickets / event page: https://www.axs.com/events/
+ 1723005/joshua-slone-tickets?skin=brooklynsteel\n\nLISTEN:\nSpotify: htt
+ ps://open.spotify.com/search/Joshua%20Slone\nYouTube: https://www.youtub
+ e.com/results?search_query=Joshua+Slone\n\nWHY THIS PICK: Americana sing
+ er-songwriter storytelling echoes John Prine\, Willie Nelson\, and Van M
+ orrison\, all favorites of this listener. (match 7/10)
+URL:https://www.axs.com/events/1723005/joshua-slone-tickets?skin=brooklyn
+ steel
+END:VEVENT
+BEGIN:VEVENT
 UID:fhs-2027-07-30-jason-isbell-and-the@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270730T213000Z
 DTEND:20270731T003000Z
 SUMMARY:★ JASON ISBELL AND THE 400 UNIT & DRIVE-BY TRUCKERS @ Forest Hi
@@ -2679,7 +3387,7 @@ URL:https://www.axs.com/events/1679106/jason-isbell-and-the-400-unit-driv
 END:VEVENT
 BEGIN:VEVENT
 UID:fhs-2027-09-11-mt-joy@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270911T220000Z
 DTEND:20270912T010000Z
 SUMMARY:MT. JOY @ Forest Hills Stadium
@@ -2696,7 +3404,7 @@ URL:https://www.axs.com/events/1719544/mt-joy-tickets?skin=foresthills
 END:VEVENT
 BEGIN:VEVENT
 UID:elsewhere-2027-09-17-7pm-sampa-the-great@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270917T230000Z
 DTEND:20270918T020000Z
 SUMMARY:★ Sampa The Great @ Elsewhere
@@ -2712,7 +3420,7 @@ URL:https://www.elsewhere.club/events/2004093890776
 END:VEVENT
 BEGIN:VEVENT
 UID:sultan-2027-09-19-7pm-lpr-presents-boogie-@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270919T230000Z
 DTEND:20270920T020000Z
 SUMMARY:★ LPR Presents: Boogie Belgique @ The Sultan Room
@@ -2728,7 +3436,7 @@ URL:https://link.dice.fm/GB97BE38BFEF?pid=664BA370
 END:VEVENT
 BEGIN:VEVENT
 UID:fhs-2027-09-28-fontaines-d-c@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270928T210000Z
 DTEND:20270929T000000Z
 SUMMARY:FONTAINES D.C. @ Forest Hills Stadium
@@ -2747,7 +3455,7 @@ URL:https://www.axs.com/events/1631716/fontaines-dc-tickets?skin=foresthi
 END:VEVENT
 BEGIN:VEVENT
 UID:fhs-2027-09-29-fontaines-d-c@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20270929T210000Z
 DTEND:20270930T000000Z
 SUMMARY:FONTAINES D.C. @ Forest Hills Stadium
@@ -2765,8 +3473,25 @@ URL:https://www.axs.com/events/1644736/fontaines-dc-tickets?skin=foresthi
  lls
 END:VEVENT
 BEGIN:VEVENT
+UID:hoy-2027-10-01-22-00-house-of-grooves-eli@show-bot
+DTSTAMP:20261219T193236Z
+DTSTART:20271002T020000Z
+DTEND:20271002T050000Z
+SUMMARY:★ House of Grooves: Eli Escobar All Night! @ House of Yes
+LOCATION:House of Yes\, 2 Wyckoff Ave\, Brooklyn\, NY 11237
+DESCRIPTION:ARTIST / DJ: Eli Escobar\nEVENT: House of Grooves: Eli Escoba
+ r All Night!\nVENUE: House of Yes\, 2 Wyckoff Ave\, Brooklyn\, NY 11237\
+ n\nTICKETS: price not shown on the venue's listing - check the link.\nTi
+ ckets / event page: https://calendar.houseofyes.org/e/AcXRJ1f78R\n\nLIST
+ EN:\nSpotify: https://open.spotify.com/search/Eli%20Escobar\nYouTube: ht
+ tps://www.youtube.com/results?search_query=Eli+Escobar\n\nWHY THIS PICK:
+  House of Grooves is a groove-focused night with Eli Escobar\, fitting t
+ he listener's love of fun\, funky\, old-school dance music. (match 8/10)
+URL:https://calendar.houseofyes.org/e/AcXRJ1f78R
+END:VEVENT
+BEGIN:VEVENT
 UID:elsewhere-2027-11-17-7pm-klangkarussell-live-@show-bot
-DTSTAMP:20261219T134029Z
+DTSTAMP:20261219T193236Z
 DTSTART:20271118T000000Z
 DTEND:20271118T030000Z
 SUMMARY:★ Klangkarussell Live: Americas 2027 Tour @ Elsewhere
@@ -2781,5 +3506,22 @@ DESCRIPTION:ARTIST / DJ: Klangkarussell\nEVENT: Klangkarussell Live: Amer
  all fits the listener's taste for fused\, non-repetitive electronic musi
  c. (match 8/10)
 URL:https://www.elsewhere.club/events/2003462722936
+END:VEVENT
+BEGIN:VEVENT
+UID:hoy-2027-12-03-22-00-house-of-grooves-eli@show-bot
+DTSTAMP:20261219T193236Z
+DTSTART:20271204T030000Z
+DTEND:20271204T060000Z
+SUMMARY:★ House of Grooves: Eli Escobar All Night! @ House of Yes
+LOCATION:House of Yes\, 2 Wyckoff Ave\, Brooklyn\, NY 11237
+DESCRIPTION:ARTIST / DJ: Eli Escobar\nEVENT: House of Grooves: Eli Escoba
+ r All Night!\nVENUE: House of Yes\, 2 Wyckoff Ave\, Brooklyn\, NY 11237\
+ n\nTICKETS: price not shown on the venue's listing - check the link.\nTi
+ ckets / event page: https://calendar.houseofyes.org/e/gOvQb0yODG\n\nLIST
+ EN:\nSpotify: https://open.spotify.com/search/Eli%20Escobar\nYouTube: ht
+ tps://www.youtube.com/results?search_query=Eli+Escobar\n\nWHY THIS PICK:
+  House of Grooves is a groove-focused night with Eli Escobar\, fitting t
+ he listener's love of fun\, funky\, old-school dance music. (match 8/10)
+URL:https://calendar.houseofyes.org/e/gOvQb0yODG
 END:VEVENT
 END:VCALENDAR
